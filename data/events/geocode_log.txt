@@ -1,0 +1,158 @@
+   !!! UNRESOLVED: Belakuchi, Alaknanda Valley
+   OK  CB0002 Dobata Village, Pithoragarh district       -> Balasi Dobata, Tehri, Tehri Garhwal, Uttarakhand, 249001, In  <-- LOW CONFIDENCE
+   !!! UNRESOLVED: Kanoldiya Gad, Uttarkashi
+   OK  CB0004 Saikot-Chamoli                             -> Saikot, Chamoli Tehsil, Chamoli, Uttarakhand, 246424, India
+   !!! UNRESOLVED: Kuntha-Rudraprayag
+   OK  CB0006 Sirwari-Rudraprayag                        -> Sirwari, Khalyan, Jakholi, Rudraprayag, Uttarakhand, 246141,
+   !!! UNRESOLVED: Gyansu Nala, Uttarkashi
+   !!! UNRESOLVED: Mandakhal Chennil-Pauri Garhwal
+   !!! UNRESOLVED: Karmi-Kapkote, Bageshwar
+   !!! UNRESOLVED: Nilkanth-Puri Garhwal
+   !!! UNRESOLVED: Dewar Khadora, Gangolgaon, Chamoli
+   OK  CB0012 Gadni, Chamoli                             -> kothi gadni, umari, Devprayag, Tehri Garhwal, Uttarakhand, 2  <-- LOW CONFIDENCE
+   !!! UNRESOLVED: Patidi hill, Musudiyar, Chamoli
+   !!! UNRESOLVED: Bhintai-Pauri Garhwal
+   !!! UNRESOLVED: Berinaga Pithoragarh
+   !!! UNRESOLVED: Raintoli, Pithoragarh
+   OK  CB0017 Chirgaon, Shimla                           -> Chirgaon, Shimla, Himachal Pradesh, India
+   !!! UNRESOLVED: Bhenti-Paundar villages, Okhimath tehsil, Rudraprayag
+   ! Malpa, India -> hits outside IHR
+   !!! UNRESOLVED: Malpa, Kali Valley, Pithoragarh
+   !!! UNRESOLVED: Pujargaon village, Uttarkashi
+   OK  CB0021 Phata-Byung, Ukhimath tehsil, Rudrapraya   -> Phata Byung, Ukhimath, Rudraprayag, Uttarakhand, 246471, Ind
+   OK  CB0022 Phata-Rudraprayag                          -> Phata, Dhargaon, Ukhimath, Rudraprayag, Uttarakhand, 246471,
+   OK  CB0023 Gona, Tehri                                -> Gona, Ghansali, Tehri Garhwal, Uttarakhand, 249125, India
+   !!! UNRESOLVED: Khetgoan, Pithoragarh
+   !!! UNRESOLVED: Marwari and Agunda, Bhudakedar (Thati Kathur) in Balganga valley, Tehri
+   !!! UNRESOLVED: Bhatwari and Dunda, Uttarkashi
+   !!! UNRESOLVED: Shillagarh, Gursa area, Kullu District
+   !!! UNRESOLVED: Sarnol, Uttarkashi
+   OK  CB0029 Chamoli District                           -> Chamoli, Uttarakhand, India
+   !!! UNRESOLVED: Aamparav, Nainital
+   !!! UNRESOLVED: Near Badrinath
+   ! Teela, India -> hits outside IHR
+   !!! UNRESOLVED: Teela, Thalisain, Pauri Garhwal
+   OK  CB0033 Govindghat, Tuphani nala, Chamoli          -> Govindghat, Joshimath Tehsil, Chamoli, Uttarakhand, India
+   OK  CB0034 Jhuni, Kapkot tehsil, Bageshwar            -> Jhuni, Kapkot, Bageshwar, Uttarakhand, India
+   OK  CB0035 Vijaynagar, Agastmuni, Rudraprayag         -> Vijaynagar, Afzalgarh, Bijnor, Uttar Pradesh, India  <-- LOW CONFIDENCE
+   !!! UNRESOLVED: Semla tok of Rathi village, Dharchula tehsil, Pithoragarh
+   OK  CB0037 Atholi village, Bhatwari tehsil, Uttarka   -> Atholi, Atholi (Paddar), Kishtwar, Jammu and Kashmir, India  <-- LOW CONFIDENCE
+   OK  CB0038 Ladoli, Devali, Gholtir and Gursyal, Rud   -> Ladoli, Rudraprayag, Uttarakhand, 246495, India
+   OK  CB0039 Chamoli tehsil, Chamoli                    -> Chamoli Tehsil, Chamoli, Uttarakhand, India
+   ! Bhavi Village, India -> hits outside IHR
+   !!! UNRESOLVED: Bhavi Village, Ganvi
+   OK  CB0041 Baram, Pithoragarh                         -> Baram, Didihat, Pithoragarh district, Uttarakhand, India
+   OK  CB0042 Chamoli                                    -> Chamoli, Uttarakhand, India
+   !!! UNRESOLVED: Nachni, Munsiyari, Pithoragarh
+   !!! UNRESOLVED: Jhakhla and Lah, Pithoragarh
+   OK  CB0045 Leh, Ladakh                                -> Srinagar-Leh Highway, Dal Gate, Munawar Abad, Srinagar, Jamm  <-- LOW CONFIDENCE
+   OK  CB0046 Leh, Ladakh                                -> Srinagar-Leh Highway, Dal Gate, Munawar Abad, Srinagar, Jamm  <-- LOW CONFIDENCE
+   OK  CB0047 Leh, Ladakh                                -> Srinagar-Leh Highway, Dal Gate, Munawar Abad, Srinagar, Jamm  <-- LOW CONFIDENCE
+   OK  CB0048 Almora                                     -> Almora, Uttarakhand, India
+   !!! UNRESOLVED: Sumgarh Village, Kapkot tehsil, Bageshwar
+   !!! UNRESOLVED: Doda-Batote Highway, Jammu
+   OK  CB0051 Upper Manali                               -> Upper Jogini Falls, Bahang, Manali, Kullu, Himachal Pradesh,  <-- LOW CONFIDENCE
+   !!! UNRESOLVED: Pandrasu ridge, Uttarkashi
+   OK  CB0053 Ukhimath, Rudraprayag                      -> Ukhimath, Rudraprayag, Uttarakhand, India
+   OK  CB0054 Rudraprayag, Chamoli, Uttarkashi, Bagesh   -> Rudraprayag, Uttarakhand, India  <-- LOW CONFIDENCE
+   OK  CB0055 Ukhimath, Rudraprayag                      -> Ukhimath, Rudraprayag, Uttarakhand, India
+   OK  CB0056 Tehri Garhwal District                     -> Tehri Garhwal, Uttarakhand, India
+   OK  CB0057 Kashmir Valley                             -> Kashmir Valley Motors, NH1, Hyderpora, Srinagar, Jammu and K  <-- LOW CONFIDENCE
+   OK  CB0058 Pahalgam, Anantnag                         -> Pahalgam, Anantnag, Jammu and Kashmir, 192126, India
+   OK  CB0059 Sonamarg, Srinagar                         -> Sonamarg, Kangan, Ganderbal, Jammu and Kashmir, India  <-- LOW CONFIDENCE
+   OK  CB0060 Ganderbal                                  -> Ganderbal, Jammu and Kashmir, India
+   OK  CB0061 Baltal                                     -> Baltal, Kangan, Ganderbal, Jammu and Kashmir, 191203, India  <-- LOW CONFIDENCE
+   OK  CB0062 Jibhi Village, Banjar, Kullu               -> Jibhi, Banjar, Kullu, Himachal Pradesh, 175123, India
+   OK  CB0063 Choskore Village Kargil                    -> Choskore, Sankoo tehsil, Kargil district, Ladakh, India  <-- LOW CONFIDENCE
+   OK  CB0064 Wakha Villages, Kargil                     -> Wakha, Kargil tehsil, Kargil district, Ladakh, India  <-- LOW CONFIDENCE
+   !!! UNRESOLVED: Upper Ganglass, Saboo, Leh, Ladakh
+   OK  CB0066 Dharampur, Mandi                           -> CHC,Dharampur, NH3, Banal, Dharmpur, Mandi, Himachal Pradesh
+   OK  CB0067 Biama, Leh                                 -> Biamaa, Sham, Ladakh, India, Leh  <-- LOW CONFIDENCE
+   !!! UNRESOLVED: Tharali and Karnaprayag, Chamoli
+   OK  CB0069 Chamoli, Tehri                             -> Chamoli, Uttarakhand, India
+   ! Kemra, India -> hits outside IHR
+   !!! UNRESOLVED: Kemra, Kothiara, Tehri
+   !!! UNRESOLVED: Siliara, Kothiara, Tehri
+   !!! UNRESOLVED: Pithoragarh and Chamoli
+   !!! UNRESOLVED: Tatalgaon and Bijrani near Chaukhutia
+   OK  CB0074 Kedarnath & Rambara, Rudraprayag           -> Gaurikund Kedarnath Trek, Rambara, Ukhimath, Rudraprayag, Ut
+   OK  CB0075 Haridwar                                   -> Haridwār, Hardwar, Haridwar, Uttarakhand, 249401, India
+   OK  CB0076 Thathri, Doda District                     -> Thathri, Doda, Jammu and Kashmir, India
+   OK  CB0077 Pithoragarh                                -> Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttar
+   OK  CB0078 Solan                                      -> Bhainsiya Solan, Bironkhal, Sult, Almora, Uttarakhand, India  <-- LOW CONFIDENCE
+   OK  CB0079 Chamoli                                    -> Chamoli, Uttarakhand, India
+   OK  CB0080 Tehri                                      -> Tehri, Tehri Garhwal, Uttarakhand, India
+   OK  CB0081 Pithoragarh                                -> Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttar
+   OK  CB0082 Dehradun                                   -> Dehradun, Uttarakhand, 248001, India
+   OK  CB0083 Chamoli                                    -> Chamoli, Uttarakhand, India
+   OK  CB0084 Uttarkashi                                 -> Uttarkashi, Uttarakhand, India
+   !!! UNRESOLVED: Malari village of Niti Ghati in Joshimath tehsil, Chamoli
+   OK  CB0086 Chamoli, Almora                            -> Chamoli, Pilkholi, Ranikhet, Almora, Uttarakhand, 263645, In
+   !!! UNRESOLVED: Rudra Prayag, Pauri, Uttarkashi
+   OK  CB0088 Poonch                                     -> Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+   !!! UNRESOLVED: Rudra Prayag, Chamoli
+   !!! UNRESOLVED: Padmalla-Faldiya, Dewal block, Chamoli
+   OK  CB0091 Tehri, Rudra Prayag                        -> Tehri, Tehri Garhwal, Uttarakhand, India
+   OK  CB0092 Bageshwar                                  -> Bageshwar, Uttarakhand, India
+   !!! UNRESOLVED: Tikochi, Makudi, Arakot, Uttarkashi
+   OK  CB0094 Uttarkashi                                 -> Uttarkashi, Uttarakhand, India
+   OK  CB0095 Almora                                     -> Almora, Uttarakhand, India
+   OK  CB0096 Govindghat, Joshimath tehsil, Chamoli      -> Govindghat, Joshimath Tehsil, Chamoli, Uttarakhand, India
+   OK  CB0097 Pithoragarh                                -> Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttar
+   OK  CB0098 Dehradun                                   -> Dehradun, Uttarakhand, 248001, India
+   OK  CB0099 Pithoragarh                                -> Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttar
+   OK  CB0100 Chamoli                                    -> Chamoli, Uttarakhand, India
+   OK  CB0101 Pithoragarh                                -> Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttar
+   OK  CB0102 Pithoragarh, Chamoli                       -> Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttar  <-- LOW CONFIDENCE
+   OK  CB0103 Tehri                                      -> Tehri, Tehri Garhwal, Uttarakhand, India
+   !!! UNRESOLVED: Rudra Prayag, Bageshwar
+   OK  CB0105 Dehradun                                   -> Dehradun, Uttarakhand, 248001, India
+   OK  CB0106 Gohar, Mandi                               -> Gohar, Kutachi, Chachyot, Mandi, Himachal Pradesh, 175028, I
+   OK  CB0107 Chamoli                                    -> Chamoli, Uttarakhand, India
+   OK  CB0108 Tehri, Uttarkashi, Rudra Prayag            -> Tehri, Tehri Garhwal, Uttarakhand, India  <-- LOW CONFIDENCE
+   OK  CB0109 Chamoli, Rudra Prayag                      -> Chamoli, Uttarakhand, India
+   OK  CB0110 Almora                                     -> Almora, Uttarakhand, India
+   OK  CB0111 Tehri                                      -> Tehri, Tehri Garhwal, Uttarakhand, India
+   OK  CB0112 Uttarkashi                                 -> Uttarkashi, Uttarakhand, India
+   OK  CB0113 Tehri                                      -> Tehri, Tehri Garhwal, Uttarakhand, India
+   OK  CB0114 Tehri, Chamoli                             -> Tehri, Tehri Garhwal, Uttarakhand, India  <-- LOW CONFIDENCE
+   OK  CB0115 Dehradun, Chamoli                          -> MAHINDRA DEHRADUN PREMIER MOTORS, NH107A, Lālsānga, Gopeshwa
+   !!! UNRESOLVED: Bangwadi Village, Pauri
+   OK  CB0117 Bhagsu Nag in Dharamshala                  -> Bhagsu Nag Pool, Bhagsu Naag Waterfall Pathway, Upper Bhagsu  <-- LOW CONFIDENCE
+   OK  CB0118 Bageshwar                                  -> Bageshwar, Uttarakhand, India
+   OK  CB0119 Uttarkashi                                 -> Uttarkashi, Uttarakhand, India
+   !!! UNRESOLVED: Dehradun and surrounding areas
+   !!! UNRESOLVED: Hunzar, Dachhan Area, Kishtwar
+   !!! UNRESOLVED: Challal, Kasol / Kullu
+   OK  CB0123 Pahalgam, Amarnath Shrine Route            -> Pahalgam, Anantnag, Jammu and Kashmir, 192126, India  <-- LOW CONFIDENCE
+   !!! UNRESOLVED: Chanaighad, Kullu
+   ! Kandhwara, India -> hits outside IHR
+   !!! UNRESOLVED: Kandhwara, Chamba
+   OK  CB0126 Chowari, Chamba                            -> Chowari, Bhattiyat, Chamba, Himachal Pradesh, 176302, India
+   !!! UNRESOLVED: Dharedi, Chamba
+   OK  CB0128 Mangarh, Sirmaur                           -> mangarh, Pachhad, Sirmaur, Himachal Pradesh, 173024, India
+   OK  CB0129 Painka, Chamoli district                   -> Painka, Joshīmath, Joshimath Tehsil, Chamoli, Uttarakhand, I
+   !!! UNRESOLVED: Chal Village, Pithoragarh
+   !!! UNRESOLVED: Niti Valley, Joshimath-Malari
+   OK  CB0132 Ungiya, Bageshwar                          -> Ungiya, Kapkot, Bageshwar, Uttarakhand, India
+   OK  CB0133 Kumtoli, Kapkot Tehsil                     -> Kumtoli, Kapkot, Bageshwar, Uttarakhand, 263632, India  <-- LOW CONFIDENCE
+   !!! UNRESOLVED: Raulim Thalisain
+   !!! UNRESOLVED: Amigarhi, Kotabagh
+   OK  CB0136 Gaurikund, Rudraprayag                     -> Gaurikund, Ukhimath, Rudraprayag, Uttarakhand, 246477, India
+   OK  CB0137 Maroda, Dhanolti                           -> Maroda, Thailisain, Pauri Garhwal, Uttarakhand, India  <-- LOW CONFIDENCE
+   OK  CB0138 Lincholi, Kedarnath                        -> Lincholi, Gaurikund Kedarnath Trek, Kedarnath, Ukhimath, Rud  <-- LOW CONFIDENCE
+   OK  CB0139 Pauri                                      -> Pauri, Pauri Garhwal, Uttarakhand, India
+   !!! UNRESOLVED: Jalla Gadera, Uttarkashi
+   !!! UNRESOLVED: Aamsaur Village, Pauri
+   !!! UNRESOLVED: Aukhlyun, Mohan Dhai, Almora
+   OK  CB0143 Palchan, Kullu                             -> Palchan, Manali, Kullu, Himachal Pradesh, 175103, India
+   OK  CB0144 Gaurikund-Kedarnath                        -> Gaurikund Kedarnath Trek, Kedarnath, Ukhimath, Rudraprayag,   <-- LOW CONFIDENCE
+   OK  CB0145 Kullu, Mandi, Shimla                       -> Kullu, Himachal Pradesh, 175100, India
+   !!! UNRESOLVED: Kawcherwan, Ganderbal
+   !!! UNRESOLVED: Okhimath-Rudraprayag
+
+Wrote /Users/daiwikvalaboju/Desktop/ehds/data/events/event_locations.csv  (147 rows)
+coord_source
+nominatim                   64
+unresolved                  58
+nominatim_low_confidence    25

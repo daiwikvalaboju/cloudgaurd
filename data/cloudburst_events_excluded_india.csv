@@ -1,0 +1,1 @@
+event_id,date,time,latitude,longitude,place,district,state,region,rainfall_15min,rainfall_30min,rainfall_1h,rainfall_3h,rainfall_6h,rainfall_24h,source,source_url,source_type,verification_status,confidence,verification_notes,meteorological_context

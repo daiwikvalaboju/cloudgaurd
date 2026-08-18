@@ -1,0 +1,246 @@
+/* CloudGuard — Base Design System */
+/* Premium climate-intelligence visual identity: atmospheric navy + electric cyan */
+
+:root {
+  /* Core palette */
+  --bg-primary: #06111c;
+  --bg-secondary: #0b1c2b;
+  --bg-card: #0f2033;
+  --bg-card-hover: #142a41;
+  --bg-elevated: #1a3450;
+
+  /* Text */
+  --text-primary: #f2f6fb;
+  --text-secondary: #93a6c0;
+  --text-muted: #5b6f88;
+  --text-inverse: #06111c;
+
+  /* Accent */
+  --accent: #38d5ff;
+  --accent-2: #5caeff;
+  --accent-dim: #1c93bd;
+  --accent-glow: rgba(56, 213, 255, 0.15);
+
+  /* Risk colors */
+  --risk-low: #22c55e;
+  --risk-low-bg: rgba(34, 197, 94, 0.12);
+  --risk-elevated: #f59e0b;
+  --risk-elevated-bg: rgba(245, 158, 11, 0.12);
+  --risk-high: #ef4444;
+  --risk-high-bg: rgba(239, 68, 68, 0.12);
+  --risk-very-high: #dc2626;
+  --risk-very-high-bg: rgba(220, 38, 38, 0.12);
+
+  /* Borders */
+  --border: #17293d;
+  --border-light: #223c58;
+  --border-accent: rgba(56, 213, 255, 0.3);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 24px rgba(56, 213, 255, 0.12);
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 112px;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Manrope', var(--font-sans);
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Motion */
+  --ease-premium: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout */
+  --max-width: 1200px;
+  --max-width-wide: 1440px;
+  --nav-height: 72px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Base colour lives here, not on <body>, so the rain canvas can sit behind
+     the page content at a negative z-index. See .site-rain-canvas. */
+  background: var(--bg-primary);
+}
+
+body {
+  font-family: var(--font-sans);
+  background: transparent;
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a { color: var(--accent); text-decoration: none; transition: color 0.2s; }
+a:hover { color: #6fe3ff; }
+
+img { max-width: 100%; display: block; }
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+h1 { font-size: clamp(2.1rem, 5vw, 3.5rem); }
+h2 { font-size: clamp(1.6rem, 3.2vw, 2.5rem); }
+h3 { font-size: clamp(1.125rem, 2vw, 1.5rem); }
+
+/* Large cinematic statement type — hero headline, section 01/02/06 breaks */
+.display-heading {
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+  font-size: clamp(2.75rem, 6.4vw, 6rem);
+}
+
+.section-label, .eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: var(--space-sm);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-label::before, .eyebrow::before {
+  content: "";
+  width: 16px;
+  height: 1px;
+  background: var(--accent);
+  display: inline-block;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+.container-wide {
+  max-width: var(--max-width-wide);
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #38d5ff 0%, #5caeff 50%, #38d5ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Visually hidden (accessibility) */
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* Navbar logo */
+.navbar-logo {
+  width: 32px;
+  height: 32px;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+/* Demo-data disclosure — anywhere illustrative (non-live) values are shown */
+.demo-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--risk-elevated);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  background: var(--risk-elevated-bg);
+  padding: 3px 9px;
+  border-radius: 20px;
+}
+
+/* Scroll-reveal utility — driven by js/interactions.js via IntersectionObserver */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.8s var(--ease-premium), transform 0.8s var(--ease-premium);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-stagger.is-visible > * {
+  transition-delay: calc(var(--reveal-i, 0) * 90ms);
+}
+
+/* Desktop custom cursor — see js/interactions.js. Never replaces the system
+   cursor; it draws an additional dot that follows the pointer. */
+#cg-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 12px rgba(56, 213, 255, 0.7);
+  pointer-events: none;
+  z-index: var(--z-overlay, 200);
+  transform: translate3d(-100px, -100px, 0);
+  transition: width 0.2s var(--ease-premium), height 0.2s var(--ease-premium),
+              margin 0.2s var(--ease-premium), background 0.2s ease, opacity 0.2s ease;
+  will-change: transform;
+}
+#cg-cursor.cg-cursor-hover {
+  width: 30px;
+  height: 30px;
+  margin: -15px 0 0 -15px;
+  background: transparent;
+  border: 1.5px solid var(--accent);
+  box-shadow: 0 0 18px rgba(56, 213, 255, 0.45);
+}
+@media (hover: none), (pointer: coarse) {
+  #cg-cursor { display: none; }
+}
+
+/* The atmospheric background layer stack lives in css/atmosphere.css. */
+
+/* Prefers reduced motion: disable all animations */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}

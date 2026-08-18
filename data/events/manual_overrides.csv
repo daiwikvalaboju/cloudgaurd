@@ -1,0 +1,28 @@
+event_id,lat,lon,coord_source,note
+CB0073,29.88560,79.35190,manual_exact,Chaukhutia area Almora; latitude.to (agent research)
+CB0078,30.90450,77.09670,manual_exact,Solan town HP (known location); fixes wrong OSM resolution to Almora
+CB0085,30.68330,79.90000,manual_exact,Malari village Niti valley Chamoli (known)
+CB0090,30.14750,79.62240,manual_exact,Padmalla-Faldiya Dewal block Chamoli; village-directory
+CB0093,31.01447,77.99212,manual_exact,Arakot Mori tehsil Uttarkashi; indiamapia (agent research)
+CB0102,30.22338,79.44843,manual_tehsil,Chamoli-side Ghat Nandakini; catalog label Pithoragarh+Chamoli ambiguous
+CB0104,30.39446,79.02293,manual_tehsil,Augustmuni Rudraprayag; geonames (agent research)
+CB0108,30.57441,78.32766,manual_tehsil,Chinyalisaur Uttarkashi; osm (agent research) - multi-district label
+CB0114,30.39086,78.48030,manual_district,Tehri town Tehri Garhwal; district-level approximation
+CB0116,30.02033,79.04986,manual_tehsil,Bagwadi Thalisain block Pauri; osm (agent research)
+CB0120,30.32000,78.03000,manual_district,Dehradun city; district-level approximation for 'Dehradun and surrounding areas'
+CB0121,33.32135,76.28004,manual_exact,Dachhan Kishtwar JK; indiamapia (agent research)
+CB0122,32.00800,77.31500,manual_tehsil,Kasol Parvati valley Kullu (known); agent coordinate appeared west of valley
+CB0124,31.54767,77.53566,manual_tehsil,Chanaighad Baga Sarahan panchayat Kullu; osm (agent research)
+CB0125,32.78946,76.05805,manual_exact,Kandhwara Chamba; geonames (agent research)
+CB0127,32.48461,76.17771,manual_tehsil,Dharedi Mehla block Chamba; osm (agent research)
+CB0130,30.17812,80.58130,manual_exact,Chal village Darma valley Dharchula Pithoragarh; osm (agent research)
+CB0131,30.68330,79.90000,manual_exact,Niti valley Joshimath-Malari Chamoli (known)
+CB0134,30.02033,79.04986,manual_tehsil,Rauli/Raulim Thalisain block Pauri; osm (agent research)
+CB0135,29.37737,79.45773,manual_exact,Amigarhi Kotabagh Nainital; geonames (agent research)
+CB0140,31.07196,77.86445,manual_tehsil,Jalla gadera Mori Uttarkashi; geonames (agent research)
+CB0141,29.78609,78.57460,manual_exact,Amsaur Kotdwara Pauri Garhwal; indiamapia (agent research)
+CB0142,29.59710,79.65910,manual_district,Almora town; catalog says Almora but only Okhalyun found is Pauri - flagged
+CB0144,30.55000,79.07000,manual_exact,Gaurikund-Kedarnath Rudraprayag (known)
+CB0146,34.26361,74.90341,manual_tehsil,Kangan Ganderbal JK; osm (agent research)
+CB0087,30.29000,78.98000,manual_district,Rudraprayag town; catalog label spans Rudra Prayag+Pauri+Uttarkashi - district-level approximation
+CB0089,30.29000,78.98000,manual_district,Rudraprayag town; 2019-08-07 Rudraprayag cloudburst cluster (Bhimtala area) - district-level approximation

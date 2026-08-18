@@ -1,0 +1,147 @@
+date,date_end,date_precision,location,state,deaths,reference,source_papers,match_info,event_id
+1970-07-20,,day,"Belakuchi, Alaknanda Valley",UK,200,"Joshi and Kumar 2006; Joshi and Kumar, 2006",pareta_2025; khanduri_2020,merged khanduri#1,CB0001
+1971-07-13,1971-07-19,day_range,"Dobata Village, Pithoragarh district",UK,,"Sajwan and Khanduri, 2018",khanduri_2020,khanduri-only,CB0002
+1978-08-04,1978-08-05,day_range,"Kanoldiya Gad, Uttarkashi",UK,,"Prakesh, 2015a",khanduri_2020,khanduri-only,CB0003
+1979-06-17,,day,Saikot-Chamoli,UK,3,"Joshi and Kumar 2006; Joshi and Kumar, 2006",pareta_2025; khanduri_2020,merged khanduri#4,CB0004
+1979-08-17,,day,Kuntha-Rudraprayag,UK,39,"Joshi and Kumar 2006; Joshi and Kumar, 2006",pareta_2025; khanduri_2020,merged khanduri#5,CB0005
+1979-08-17,,day,Sirwari-Rudraprayag,UK,13,"Joshi and Kumar 2006; Joshi and Kumar, 2006",pareta_2025; khanduri_2020,merged khanduri#6,CB0006
+1980-06-24,1980-06-25,day_range,"Gyansu Nala, Uttarkashi",UK,,"Prakesh, 2015a",khanduri_2020,khanduri-only,CB0007
+1982-07-31,,day,Mandakhal Chennil-Pauri Garhwal,UK,3,"Joshi and Kumar 2006; Joshi and Kumar, 2006",pareta_2025; khanduri_2020,merged khanduri#8,CB0008
+1983-07-22,,day,"Karmi-Kapkote, Bageshwar",UK,150,"Joshi and Kumar 2006; Anbalagan, 1996",pareta_2025; khanduri_2020,merged khanduri#9,CB0009
+1990-07-09,,day,Nilkanth-Puri Garhwal,UK,100,"Joshi and Kumar 2006; Joshi and Kumar, 2006",pareta_2025; khanduri_2020,merged khanduri#10,CB0010
+1991-08-16,,day,"Dewar Khadora, Gangolgaon, Chamoli",UK,24,"Joshi and Kumar 2006; Joshi and Maikhuri, 1997",pareta_2025; khanduri_2020,merged khanduri#11,CB0011
+1992-09-02,,day,"Gadni, Chamoli",UK,14,"Joshi and Maikhuri 1997; Sati, 2007",pareta_2025; khanduri_2020,merged khanduri#12,CB0012
+1993-07-01,,month,"Patidi hill, Musudiyar, Chamoli",UK,,"Sati, 2007",khanduri_2020,khanduri-only,CB0013
+1995-08-13,,day,Bhintai-Pauri Garhwal,UK,13,"Joshi and Kumar 2006; Joshi and Kumar, 2006",pareta_2025; khanduri_2020,merged khanduri#14,CB0014
+1996-07-17,,day,Berinaga Pithoragarh,UK,2,"; Joshi and Kumar, 2006",pareta_2025; khanduri_2020,merged khanduri#15,CB0015
+1996-07-26,,day,"Raintoli, Pithoragarh",UK,,"Sajwan and Khanduri, 2018",khanduri_2020,khanduri-only,CB0016
+1997-08-15,,day,"Chirgaon, Shimla",HP,124,HPSDMA 2018,pareta_2025,pareta-only,CB0017
+1998-08-11,1998-08-19,day_range,Okhimath-Rudraprayag,UK,103,"Joshi and Kumar 2006; Naithani, 2001",pareta_2025; khanduri_2020,merged khanduri#17,CB0018
+1998-08-17,,day,"Malpa, Kali Valley, Pithoragarh",UK,221,"Joshi and Kumar 2006; Paul et al., 2000",pareta_2025; khanduri_2020,merged khanduri#18,CB0019
+2000-07-01,,month,"Pujargaon village, Uttarkashi",UK,,"Prakesh, 2015a",khanduri_2020,khanduri-only,CB0020
+2001-07-16,,day,"Phata-Byung, Ukhimath tehsil, Rudraprayag",UK,,"Naithani et al., 2002a",khanduri_2020,khanduri-only,CB0021
+2001-08-11,,day,Phata-Rudraprayag,UK,27,Joshi and Kumar 2006,pareta_2025,pareta-only,CB0022
+2001-08-31,,day,"Gona, Tehri",UK,7,"Joshi and Kumar 2006; Naithani et al., 2002b",pareta_2025; khanduri_2020,merged khanduri#21,CB0023
+2002-07-12,,day,"Khetgoan, Pithoragarh",UK,,SEOC,khanduri_2020,khanduri-only,CB0024
+2002-08-10,,day,"Marwari and Agunda, Bhudakedar (Thati Kathur) in Balganga valley, Tehri",UK,,"Sah et al., 2003",khanduri_2020,khanduri-only,CB0025
+2002-08-19,2002-08-20,day_range,"Bhatwari and Dunda, Uttarkashi",UK,,SEOC,khanduri_2020,khanduri-only,CB0026
+2003-07-16,,day,"Shillagarh, Gursa area, Kullu District",JK*,35,Das et al. 2006,pareta_2025,pareta-only,CB0027
+2003-08-29,,day,"Sarnol, Uttarkashi",UK,,SEOC,khanduri_2020,khanduri-only,CB0028
+2004-07-06,,day,Chamoli District,UK,17,Geeks for Geeks 2024,pareta_2025,pareta-only,CB0029
+2004-09-23,,day,"Aamparav, Nainital",UK,,"Rautela and Pandey, 2005",khanduri_2020,khanduri-only,CB0030
+2004-09-24,,day,Near Badrinath,UK,,"NIDM, 2015",khanduri_2020,khanduri-only,CB0031
+2005-06-21,,day,"Teela, Thalisain, Pauri Garhwal",UK,,SEOC,khanduri_2020,khanduri-only,CB0032
+2005-06-29,2005-06-30,day_range,"Govindghat, Tuphani nala, Chamoli",UK,,"Asthana and Asthana, 2014",khanduri_2020,khanduri-only,CB0033
+2005-07-21,,day,"Jhuni, Kapkot tehsil, Bageshwar",UK,,SEOC,khanduri_2020,khanduri-only,CB0034
+2005-07-21,,day,"Vijaynagar, Agastmuni, Rudraprayag",UK,,"DMMC, 2014",khanduri_2020,khanduri-only,CB0035
+2005-08-18,,day,"Semla tok of Rathi village, Dharchula tehsil, Pithoragarh",UK,,SEOC,khanduri_2020,khanduri-only,CB0036
+2005-08-27,,day,"Atholi village, Bhatwari tehsil, Uttarkashi",UK,,SEOC,khanduri_2020,khanduri-only,CB0037
+2006-07-26,,day,"Ladoli, Devali, Gholtir and Gursyal, Rudraprayag",UK,,SEOC,khanduri_2020,khanduri-only,CB0038
+2006-08-11,,day,"Chamoli tehsil, Chamoli",UK,,SEOC,khanduri_2020,khanduri-only,CB0039
+2007-08-14,,day,"Bhavi Village, Ganvi",HP,58,HPSDMA 2018,pareta_2025,pareta-only,CB0040
+2007-09-01,,month,"Baram, Pithoragarh",UK,,"Sajwan and Khanduri, 2018",khanduri_2020,khanduri-only,CB0041
+2019-09-07,,day,Chamoli,UK,-,,pareta_2025,pareta-only,CB0042
+2009-08-07,,day,"Nachni, Munsiyari, Pithoragarh",UK,38,Geeks for Geeks 2024,pareta_2025,pareta-only,CB0043
+2009-08-18,,day,"Jhakhla and Lah, Pithoragarh",UK,,"Sarkar and Kanungo, 2010",khanduri_2020,khanduri-only,CB0044
+2010-07-28,,day,"Leh, Ladakh",JK,200,Bhan et al. 2015,pareta_2025,pareta-only,CB0045
+2010-08-06,,day,"Leh, Ladakh",JK,255,Bhan et al. 2015,pareta_2025,pareta-only,CB0046
+2010-08-12,,day,"Leh, Ladakh",JK,2,Bhan et al. 2015,pareta_2025,pareta-only,CB0047
+2010-09-15,,day,Almora,UK,2,Geeks for Geeks 2024,pareta_2025,pareta-only,CB0048
+2010-09-18,,day,"Sumgarh Village, Kapkot tehsil, Bageshwar",UK,,"Prakesh, 2015b",khanduri_2020,khanduri-only,CB0049
+2011-06-09,,day,"Doda-Batote Highway, Jammu",JK,4,One India 2011,pareta_2025,pareta-only,CB0050
+2011-07-20,,day,Upper Manali,HP,2,Chandrasekhara Rao et al. 2016,pareta_2025,pareta-only,CB0051
+2012-08-03,,day,"Pandrasu ridge, Uttarkashi",UK,,"Gupta et al., 2013",khanduri_2020,khanduri-only,CB0052
+2012-09-13,,day,"Ukhimath, Rudraprayag",UK,66,"Rana et al. 2013; DMMC, 2012a",pareta_2025; khanduri_2020,merged khanduri#40,CB0053
+2013-06-16,2013-06-17,day_range,"Rudraprayag, Chamoli, Uttarkashi, Bageshwar, Pithoragarh, Uttarakhand (statewide event)",UK,,"NIDM, 2014; Khanduri et al., 2018b",khanduri_2020,khanduri-only,CB0054
+2013-09-14,,day,"Ukhimath, Rudraprayag",UK,39,Geeks for Geeks 2024,pareta_2025,pareta-only,CB0055
+2014-07-31,,day,Tehri Garhwal District,UK,4,Geeks for Geeks 2024,pareta_2025,pareta-only,CB0056
+2014-09-06,,day,Kashmir Valley,JK,200+,Indian Express 8 Sep 2014,pareta_2025,pareta-only,CB0057
+2015-07-12,,day,"Pahalgam, Anantnag",JK,2,PTI 13 Jul 2015,pareta_2025,pareta-only,CB0058
+2015-07-16,,day,"Sonamarg, Srinagar",JK,4,Indian Express 17 Jul 2015,pareta_2025,pareta-only,CB0059
+2015-07-17,,day,Ganderbal,JK,3,Daily Excelsior 17 Jul 2015,pareta_2025,pareta-only,CB0060
+2015-07-24,,day,Baltal,JK,2,PTI 24 Jul 2015,pareta_2025,pareta-only,CB0061
+2015-07-25,,day,"Jibhi Village, Banjar, Kullu",HP,-,Times of India 25 Jul 2015,pareta_2025,pareta-only,CB0062
+2015-07-28,,day,Choskore Village Kargil,JK,3,Kashmir Life 29 Jul 2015,pareta_2025,pareta-only,CB0063
+2015-07-28,,day,"Wakha Villages, Kargil",JK,1,Kashmir Life 29 Jul 2015,pareta_2025,pareta-only,CB0064
+2015-08-04,,day,"Upper Ganglass, Saboo, Leh, Ladakh",JK,-,NIH,pareta_2025,pareta-only,CB0065
+2015-08-08,,day,"Dharampur, Mandi",HP,5,Tribune 8 Aug 2015,pareta_2025,pareta-only,CB0066
+2015-08-09,,day,"Biama, Leh",JK,-,Kashmir Life 10 Aug 2015,pareta_2025,pareta-only,CB0067
+2016-05-08,,day,"Tharali and Karnaprayag, Chamoli",UK,-,,pareta_2025,pareta-only,CB0068
+2016-05-28,,day,"Chamoli, Tehri",UK,-,Millennium Post 29 May 2016,pareta_2025,pareta-only,CB0069
+2016-05-28,,day,"Kemra, Kothiara, Tehri",UK,-,"Millennium Post 29 May 2016; Dimri et al., 2017",pareta_2025; khanduri_2020,merged khanduri#42,CB0070
+2016-05-28,,day,"Siliara, Kothiara, Tehri",UK,-,"Millennium Post 29 May 2016; Dimri et al., 2017",pareta_2025; khanduri_2020,merged khanduri#42,CB0071
+2016-07-01,,day,Pithoragarh and Chamoli,UK,-,"Sajwan et al. 2017; Khanduri, 2017",pareta_2025; khanduri_2020,merged khanduri#43,CB0072
+2017-05-26,,day,Tatalgaon and Bijrani near Chaukhutia,UK,,"Chauhan and Mehrotra, 2018",khanduri_2020,khanduri-only,CB0073
+2013-06-16,,day,"Kedarnath & Rambara, Rudraprayag",UK,6500,Asthana and Asthana 2014,pareta_2025,pareta-only,CB0074
+2017-07-05,,day,Haridwar,UK,-,,pareta_2025,pareta-only,CB0075
+2017-07-20,,day,"Thathri, Doda District",JK,6+,The Quint 28 Jul 2020,pareta_2025,pareta-only,CB0076
+2017-08-14,,day,Pithoragarh,UK,-,"Khanduri et al. 2018; Khanduri et al., 2018a",pareta_2025; khanduri_2020,merged khanduri#45,CB0077
+2017-08-14,,day,Solan,UK,-,"(note: Solan is in HP, not UK - source error)",pareta_2025,pareta-only,CB0078
+2018-05-02,,day,Chamoli,UK,-,,pareta_2025,pareta-only,CB0079
+2018-06-01,,day,Tehri,UK,-,,pareta_2025,pareta-only,CB0080
+2018-07-02,,day,Pithoragarh,UK,-,,pareta_2025,pareta-only,CB0081
+2018-07-11,,day,Dehradun,UK,-,,pareta_2025,pareta-only,CB0082
+2018-07-16,,day,Chamoli,UK,-,,pareta_2025,pareta-only,CB0083
+2018-07-17,,day,Uttarkashi,UK,-,; SEOC,pareta_2025; khanduri_2020,merged khanduri#46,CB0084
+2018-07-19,,day,"Malari village of Niti Ghati in Joshimath tehsil, Chamoli",UK,,SEOC,khanduri_2020,khanduri-only,CB0085
+2019-06-02,,day,"Chamoli, Almora",UK,-,,pareta_2025,pareta-only,CB0086
+2019-07-04,,day,"Rudra Prayag, Pauri, Uttarkashi",UK,-,,pareta_2025,pareta-only,CB0087
+2019-08-01,,day,Poonch,JK,-,,pareta_2025,pareta-only,CB0088
+2019-08-07,,day,"Rudra Prayag, Chamoli",UK,-,,pareta_2025,pareta-only,CB0089
+2019-08-08,2019-08-09,day_range,"Padmalla-Faldiya, Dewal block, Chamoli",UK,,SEOC,khanduri_2020,khanduri-only,CB0090
+2019-08-09,,day,"Tehri, Rudra Prayag",UK,-,,pareta_2025,pareta-only,CB0091
+2019-08-12,,day,Bageshwar,UK,-,,pareta_2025,pareta-only,CB0092
+2019-08-18,,day,"Tikochi, Makudi, Arakot, Uttarkashi",UK,27,"Chauhan et al. 2022; Khanduri and Sajwan, 2019",pareta_2025; khanduri_2020,merged khanduri#49,CB0093
+2019-08-23,,day,Uttarkashi,UK,-,,pareta_2025,pareta-only,CB0094
+2019-09-02,,day,Almora,UK,-,,pareta_2025,pareta-only,CB0095
+2019-09-06,2019-09-07,day_range,"Govindghat, Joshimath tehsil, Chamoli",UK,,SEOC,khanduri_2020,khanduri-only,CB0096
+2019-09-06,,day,Pithoragarh,UK,-,,pareta_2025,pareta-only,CB0097
+2019-09-27,,day,Dehradun,UK,-,,pareta_2025,pareta-only,CB0098
+2020-07-14,,day,Pithoragarh,UK,-,Sandrp 18 Oct 2020,pareta_2025,pareta-only,CB0099
+2018-07-19,,day,Chamoli,UK,-,,pareta_2025,pareta-only,CB0100
+2020-07-19,,day,Pithoragarh,UK,3,Sandrp 18 Oct 2020,pareta_2025,pareta-only,CB0101
+2020-07-28,,day,"Pithoragarh, Chamoli",UK,-,Sandrp 18 Oct 2020,pareta_2025,pareta-only,CB0102
+2020-08-09,,day,Tehri,UK,-,Sandrp 18 Oct 2020,pareta_2025,pareta-only,CB0103
+2020-08-10,,day,"Rudra Prayag, Bageshwar",UK,-,Sandrp 18 Oct 2020,pareta_2025,pareta-only,CB0104
+2020-08-19,,day,Dehradun,UK,-,Sandrp 18 Oct 2020,pareta_2025,pareta-only,CB0105
+2022-08-19,,day,"Gohar, Mandi",HP,7,Hindustan Times 20 Aug 2022,pareta_2025,pareta-only,CB0106
+2020-08-25,,day,Chamoli,UK,1,Sandrp 18 Oct 2020,pareta_2025,pareta-only,CB0107
+2021-05-03,,day,"Tehri, Uttarkashi, Rudra Prayag",UK,-,Sandrp 3 Jun 2021,pareta_2025,pareta-only,CB0108
+2021-05-04,,day,"Chamoli, Rudra Prayag",UK,-,Sandrp 3 Jun 2021,pareta_2025,pareta-only,CB0109
+2021-05-05,,day,Almora,UK,-,Sandrp 3 Jun 2021,pareta_2025,pareta-only,CB0110
+2021-05-06,,day,Tehri,UK,-,Sandrp 3 Jun 2021,pareta_2025,pareta-only,CB0111
+2021-05-07,,day,Uttarkashi,UK,-,Sandrp 3 Jun 2021,pareta_2025,pareta-only,CB0112
+2021-05-11,,day,Tehri,UK,-,Sandrp 3 Jun 2021,pareta_2025,pareta-only,CB0113
+2021-05-12,,day,"Tehri, Chamoli",UK,-,,pareta_2025,pareta-only,CB0114
+2021-05-20,,day,"Dehradun, Chamoli",UK,-,Sandrp 3 Jun 2021,pareta_2025,pareta-only,CB0115
+2021-05-30,,day,"Bangwadi Village, Pauri",UK,-,Sandrp 3 Jun 2021,pareta_2025,pareta-only,CB0116
+2021-07-12,,day,Bhagsu Nag in Dharamshala,HP,-,,pareta_2025,pareta-only,CB0117
+2021-07-17,,day,Bageshwar,UK,-,Sandrp 12 Oct 2021,pareta_2025,pareta-only,CB0118
+2021-07-19,,day,Uttarkashi,UK,3,Times of India 29 Jul 2021,pareta_2025,pareta-only,CB0119
+2021-07-27,,day,Dehradun and surrounding areas,UK,-,,pareta_2025,pareta-only,CB0120
+2021-07-28,,day,"Hunzar, Dachhan Area, Kishtwar",JK,26,Amar Ujala 30 Jul 2021,pareta_2025,pareta-only,CB0121
+2022-07-06,,day,"Challal, Kasol / Kullu",HP,5,Sandrp 14 Jul 2022,pareta_2025,pareta-only,CB0122
+2022-07-08,,day,"Pahalgam, Amarnath Shrine Route",JK,-,Geeks for Geeks 2024,pareta_2025,pareta-only,CB0123
+2022-07-28,,day,"Chanaighad, Kullu",HP,6,Outlook 29 Jul 2022,pareta_2025,pareta-only,CB0124
+2022-08-08,,day,"Kandhwara, Chamba",HP,1,Danik Bhaskar 29 Jul 2022,pareta_2025,pareta-only,CB0125
+2022-08-19,,day,"Chowari, Chamba",HP,3,Punjab Kesari 19 Aug 2022,pareta_2025,pareta-only,CB0126
+2022-09-25,,day,"Dharedi, Chamba",HP,3,PTC 26 Sep 2022,pareta_2025,pareta-only,CB0127
+2022-09-25,,day,"Mangarh, Sirmaur",HP,1,Amar Ujala 25 Sep 2022,pareta_2025,pareta-only,CB0128
+2023-06-24,,day,"Painka, Chamoli district",UK,-,Sandrp 18 Oct 2023,pareta_2025,pareta-only,CB0129
+2023-07-06,,day,"Chal Village, Pithoragarh",UK,-,Sandrp 18 Oct 2023,pareta_2025,pareta-only,CB0130
+2023-07-10,,day,"Niti Valley, Joshimath-Malari",UK,-,Sandrp 18 Oct 2023,pareta_2025,pareta-only,CB0131
+2023-07-15,,day,"Ungiya, Bageshwar",UK,-,Sandrp 18 Oct 2023,pareta_2025,pareta-only,CB0132
+2023-07-18,,day,"Kumtoli, Kapkot Tehsil",UK,-,Sandrp 18 Oct 2023,pareta_2025,pareta-only,CB0133
+2023-07-20,,day,Raulim Thalisain,UK,-,Sandrp 18 Oct 2023,pareta_2025,pareta-only,CB0134
+2023-08-01,,day,"Amigarhi, Kotabagh",UK,-,Sandrp 18 Oct 2023,pareta_2025,pareta-only,CB0135
+2023-08-04,,day,"Gaurikund, Rudraprayag",UK,17,The Hindu 4 Aug 2023,pareta_2025,pareta-only,CB0136
+2023-08-06,,day,"Maroda, Dhanolti",UK,2,Sandrp 18 Oct 2023,pareta_2025,pareta-only,CB0137
+2023-08-13,,day,"Lincholi, Kedarnath",UK,1,Sandrp 18 Oct 2023,pareta_2025,pareta-only,CB0138
+2023-08-13,,day,Pauri,UK,2,Sandrp 18 Oct 2023,pareta_2025,pareta-only,CB0139
+2023-08-14,,day,"Jalla Gadera, Uttarkashi",UK,1,Sandrp 18 Oct 2023,pareta_2025,pareta-only,CB0140
+2023-08-22,,day,"Aamsaur Village, Pauri",UK,-,Sandrp 18 Oct 2023,pareta_2025,pareta-only,CB0141
+2023-09-12,,day,"Aukhlyun, Mohan Dhai, Almora",UK,-,Sandrp 18 Oct 2023,pareta_2025,pareta-only,CB0142
+2024-07-25,,day,"Palchan, Kullu",HP,-,Sphere India 24 Jul 2024,pareta_2025,pareta-only,CB0143
+2024-07-31,,day,Gaurikund-Kedarnath,UK,-,The Economic Times 1 Aug 2024,pareta_2025,pareta-only,CB0144
+2024-07-31,,day,"Kullu, Mandi, Shimla",HP,53,Business Standard 3 Aug 2024,pareta_2025,pareta-only,CB0145
+2024-08-04,,day,"Kawcherwan, Ganderbal",JK,-,Rising Kashmir 5 Aug 2024,pareta_2025,pareta-only,CB0146

@@ -1,0 +1,7 @@
+progress: 25 fetched
+progress: 50 fetched
+
+negative windows: 792 total, status summary:
+status
+ok       791
+error      1

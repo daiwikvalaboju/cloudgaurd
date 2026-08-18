@@ -1,0 +1,147 @@
+event_id,location,state,date,lat,lon,coord_source,geocode_query,osm_name
+CB0001,"Belakuchi, Alaknanda Valley",UK,1970-07-20,,,unresolved,"Belakuchi, Alaknanda Valley",
+CB0002,"Dobata Village, Pithoragarh district",UK,1971-07-13,30.4108743,78.453176,nominatim_low_confidence,"Dobata Village, Uttarakhand, India","Balasi Dobata, Tehri, Tehri Garhwal, Uttarakhand, 249001, India"
+CB0003,"Kanoldiya Gad, Uttarkashi",UK,1978-08-04,,,unresolved,"Kanoldiya Gad, Uttarkashi",
+CB0004,Saikot-Chamoli,UK,1979-06-17,30.3678931,79.3038984,nominatim,"Saikot-Chamoli, Uttarakhand, India","Saikot, Chamoli Tehsil, Chamoli, Uttarakhand, 246424, India"
+CB0005,Kuntha-Rudraprayag,UK,1979-08-17,,,unresolved,Kuntha-Rudraprayag,
+CB0006,Sirwari-Rudraprayag,UK,1979-08-17,30.4648468,78.926348,nominatim,"Sirwari-Rudraprayag, Uttarakhand, India","Sirwari, Khalyan, Jakholi, Rudraprayag, Uttarakhand, 246141, India"
+CB0007,"Gyansu Nala, Uttarkashi",UK,1980-06-24,,,unresolved,"Gyansu Nala, Uttarkashi",
+CB0008,Mandakhal Chennil-Pauri Garhwal,UK,1982-07-31,,,unresolved,Mandakhal Chennil-Pauri Garhwal,
+CB0009,"Karmi-Kapkote, Bageshwar",UK,1983-07-22,,,unresolved,"Karmi-Kapkote, Bageshwar",
+CB0010,Nilkanth-Puri Garhwal,UK,1990-07-09,,,unresolved,Nilkanth-Puri Garhwal,
+CB0011,"Dewar Khadora, Gangolgaon, Chamoli",UK,1991-08-16,,,unresolved,"Dewar Khadora, Gangolgaon, Chamoli",
+CB0012,"Gadni, Chamoli",UK,1992-09-02,30.2576957,78.6656177,nominatim_low_confidence,"Gadni, Uttarakhand, India","kothi gadni, umari, Devprayag, Tehri Garhwal, Uttarakhand, 249126, India"
+CB0013,"Patidi hill, Musudiyar, Chamoli",UK,1993-07-01,,,unresolved,"Patidi hill, Musudiyar, Chamoli",
+CB0014,Bhintai-Pauri Garhwal,UK,1995-08-13,,,unresolved,Bhintai-Pauri Garhwal,
+CB0015,Berinaga Pithoragarh,UK,1996-07-17,,,unresolved,Berinaga Pithoragarh,
+CB0016,"Raintoli, Pithoragarh",UK,1996-07-26,,,unresolved,"Raintoli, Pithoragarh",
+CB0017,"Chirgaon, Shimla",HP,1997-08-15,31.285987,77.9003397,nominatim,"Chirgaon, Shimla, Himachal Pradesh, India","Chirgaon, Shimla, Himachal Pradesh, India"
+CB0019,"Malpa, Kali Valley, Pithoragarh",UK,1998-08-17,,,unresolved,"Malpa, Kali Valley, Pithoragarh",
+CB0020,"Pujargaon village, Uttarkashi",UK,2000-07-01,,,unresolved,"Pujargaon village, Uttarkashi",
+CB0021,"Phata-Byung, Ukhimath tehsil, Rudraprayag",UK,2001-07-16,30.6268787,79.0050354,nominatim,"Phata-Byung, Uttarakhand, India","Phata Byung, Ukhimath, Rudraprayag, Uttarakhand, 246471, India"
+CB0022,Phata-Rudraprayag,UK,2001-08-11,30.5772382,79.0395018,nominatim,"Phata-Rudraprayag, Uttarakhand, India","Phata, Dhargaon, Ukhimath, Rudraprayag, Uttarakhand, 246471, India"
+CB0023,"Gona, Tehri",UK,2001-08-31,30.52964,78.6025561,nominatim,"Gona, Tehri, Uttarakhand, India","Gona, Ghansali, Tehri Garhwal, Uttarakhand, 249125, India"
+CB0024,"Khetgoan, Pithoragarh",UK,2002-07-12,,,unresolved,"Khetgoan, Pithoragarh",
+CB0025,"Marwari and Agunda, Bhudakedar (Thati Kathur) in Balganga valley, Tehri",UK,2002-08-10,,,unresolved,"Marwari and Agunda, Bhudakedar (Thati Kathur) in Balganga valley, Tehri",
+CB0026,"Bhatwari and Dunda, Uttarkashi",UK,2002-08-19,,,unresolved,"Bhatwari and Dunda, Uttarkashi",
+CB0027,"Shillagarh, Gursa area, Kullu District",JK*,2003-07-16,,,unresolved,"Shillagarh, Gursa area, Kullu District",
+CB0028,"Sarnol, Uttarkashi",UK,2003-08-29,,,unresolved,"Sarnol, Uttarkashi",
+CB0029,Chamoli District,UK,2004-07-06,30.4985956,79.6190537,nominatim,"Chamoli District, Uttarakhand, India","Chamoli, Uttarakhand, India"
+CB0030,"Aamparav, Nainital",UK,2004-09-23,,,unresolved,"Aamparav, Nainital",
+CB0031,Near Badrinath,UK,2004-09-24,,,unresolved,Near Badrinath,
+CB0032,"Teela, Thalisain, Pauri Garhwal",UK,2005-06-21,,,unresolved,"Teela, Thalisain, Pauri Garhwal",
+CB0033,"Govindghat, Tuphani nala, Chamoli",UK,2005-06-29,30.6192257,79.5619683,nominatim,"Govindghat, Uttarakhand, India","Govindghat, Joshimath Tehsil, Chamoli, Uttarakhand, India"
+CB0034,"Jhuni, Kapkot tehsil, Bageshwar",UK,2005-07-21,30.1113088,79.9896914,nominatim,"Jhuni, Uttarakhand, India","Jhuni, Kapkot, Bageshwar, Uttarakhand, India"
+CB0035,"Vijaynagar, Agastmuni, Rudraprayag",UK,2005-07-21,29.43924,78.70743,nominatim_low_confidence,"Vijaynagar, India","Vijaynagar, Afzalgarh, Bijnor, Uttar Pradesh, India"
+CB0036,"Semla tok of Rathi village, Dharchula tehsil, Pithoragarh",UK,2005-08-18,,,unresolved,"Semla tok of Rathi village, Dharchula tehsil, Pithoragarh",
+CB0037,"Atholi village, Bhatwari tehsil, Uttarkashi",UK,2005-08-27,33.2645185,76.163106,nominatim_low_confidence,"Atholi village, India","Atholi, Atholi (Paddar), Kishtwar, Jammu and Kashmir, India"
+CB0038,"Ladoli, Devali, Gholtir and Gursyal, Rudraprayag",UK,2006-07-26,30.2566724,79.0742742,nominatim,"Ladoli, Uttarakhand, India","Ladoli, Rudraprayag, Uttarakhand, 246495, India"
+CB0039,"Chamoli tehsil, Chamoli",UK,2006-08-11,30.397457,79.4757149,nominatim,"Chamoli tehsil, Chamoli, Uttarakhand, India","Chamoli Tehsil, Chamoli, Uttarakhand, India"
+CB0040,"Bhavi Village, Ganvi",HP,2007-08-14,,,unresolved,"Bhavi Village, Ganvi",
+CB0041,"Baram, Pithoragarh",UK,2007-09-01,29.8526,80.35401,nominatim,"Baram, Pithoragarh, Uttarakhand, India","Baram, Didihat, Pithoragarh district, Uttarakhand, India"
+CB0042,Chamoli,UK,2019-09-07,30.4985956,79.6190537,nominatim,"Chamoli, Uttarakhand, India","Chamoli, Uttarakhand, India"
+CB0043,"Nachni, Munsiyari, Pithoragarh",UK,2009-08-07,,,unresolved,"Nachni, Munsiyari, Pithoragarh",
+CB0044,"Jhakhla and Lah, Pithoragarh",UK,2009-08-18,,,unresolved,"Jhakhla and Lah, Pithoragarh",
+CB0045,"Leh, Ladakh",JK,2010-07-28,34.084367,74.8233412,nominatim_low_confidence,"Leh, Jammu and Kashmir, India","Srinagar-Leh Highway, Dal Gate, Munawar Abad, Srinagar, Jammu and Kashmir, 190003, India"
+CB0046,"Leh, Ladakh",JK,2010-08-06,34.084367,74.8233412,nominatim_low_confidence,"Leh, Jammu and Kashmir, India","Srinagar-Leh Highway, Dal Gate, Munawar Abad, Srinagar, Jammu and Kashmir, 190003, India"
+CB0047,"Leh, Ladakh",JK,2010-08-12,34.084367,74.8233412,nominatim_low_confidence,"Leh, Jammu and Kashmir, India","Srinagar-Leh Highway, Dal Gate, Munawar Abad, Srinagar, Jammu and Kashmir, 190003, India"
+CB0048,Almora,UK,2010-09-15,29.702651,79.4326318,nominatim,"Almora, Uttarakhand, India","Almora, Uttarakhand, India"
+CB0049,"Sumgarh Village, Kapkot tehsil, Bageshwar",UK,2010-09-18,,,unresolved,"Sumgarh Village, Kapkot tehsil, Bageshwar",
+CB0050,"Doda-Batote Highway, Jammu",JK,2011-06-09,,,unresolved,"Doda-Batote Highway, Jammu",
+CB0051,Upper Manali,HP,2011-07-20,32.2767439,77.1905539,nominatim_low_confidence,"Upper Manali, Himachal Pradesh, India","Upper Jogini Falls, Bahang, Manali, Kullu, Himachal Pradesh, 175103, India"
+CB0052,"Pandrasu ridge, Uttarkashi",UK,2012-08-03,,,unresolved,"Pandrasu ridge, Uttarkashi",
+CB0053,"Ukhimath, Rudraprayag",UK,2012-09-13,30.5845118,79.1287714,nominatim,"Ukhimath, Rudraprayag, Uttarakhand, India","Ukhimath, Rudraprayag, Uttarakhand, India"
+CB0054,"Rudraprayag, Chamoli, Uttarkashi, Bageshwar, Pithoragarh, Uttarakhand (statewide event)",UK,2013-06-16,30.4915835,79.0366067,nominatim_low_confidence,"Rudraprayag, Uttarakhand, India","Rudraprayag, Uttarakhand, India"
+CB0055,"Ukhimath, Rudraprayag",UK,2013-09-14,30.5845118,79.1287714,nominatim,"Ukhimath, Rudraprayag, Uttarakhand, India","Ukhimath, Rudraprayag, Uttarakhand, India"
+CB0056,Tehri Garhwal District,UK,2014-07-31,30.4658181,78.4837349,nominatim,"Tehri Garhwal District, Uttarakhand, India","Tehri Garhwal, Uttarakhand, India"
+CB0057,Kashmir Valley,JK,2014-09-06,34.0429288,74.7894884,nominatim_low_confidence,"Kashmir Valley, Jammu and Kashmir, India","Kashmir Valley Motors, NH1, Hyderpora, Srinagar, Jammu and Kashmir, 190014, India"
+CB0058,"Pahalgam, Anantnag",JK,2015-07-12,34.0322048,75.3226479,nominatim,"Pahalgam, Anantnag, Jammu and Kashmir, India","Pahalgam, Anantnag, Jammu and Kashmir, 192126, India"
+CB0059,"Sonamarg, Srinagar",JK,2015-07-16,34.302387,75.2965551,nominatim_low_confidence,"Sonamarg, Jammu and Kashmir, India","Sonamarg, Kangan, Ganderbal, Jammu and Kashmir, India"
+CB0060,Ganderbal,JK,2015-07-17,34.2889322,75.0407983,nominatim,"Ganderbal, Jammu and Kashmir, India","Ganderbal, Jammu and Kashmir, India"
+CB0061,Baltal,JK,2015-07-24,34.2565652,75.4170916,nominatim_low_confidence,"Baltal, Jammu and Kashmir, India","Baltal, Kangan, Ganderbal, Jammu and Kashmir, 191203, India"
+CB0062,"Jibhi Village, Banjar, Kullu",HP,2015-07-25,31.5922834,77.3526223,nominatim,"Jibhi Village, Banjar, Kullu, Himachal Pradesh, India","Jibhi, Banjar, Kullu, Himachal Pradesh, 175123, India"
+CB0063,Choskore Village Kargil,JK,2015-07-28,34.1086443,75.9492122,nominatim_low_confidence,"Choskore Village Kargil, India","Choskore, Sankoo tehsil, Kargil district, Ladakh, India"
+CB0064,"Wakha Villages, Kargil",JK,2015-07-28,34.3776668,76.3953259,nominatim_low_confidence,"Wakha Villages, Kargil, India","Wakha, Kargil tehsil, Kargil district, Ladakh, India"
+CB0065,"Upper Ganglass, Saboo, Leh, Ladakh",JK,2015-08-04,,,unresolved,"Upper Ganglass, Saboo, Leh, Ladakh",
+CB0066,"Dharampur, Mandi",HP,2015-08-08,31.8029118,76.7584459,nominatim,"Dharampur, Mandi, Himachal Pradesh, India","CHC,Dharampur, NH3, Banal, Dharmpur, Mandi, Himachal Pradesh, 175040, India"
+CB0067,"Biama, Leh",JK,2015-08-09,34.5977779,76.521754,nominatim_low_confidence,"Biama, Leh, India","Biamaa, Sham, Ladakh, India, Leh"
+CB0068,"Tharali and Karnaprayag, Chamoli",UK,2016-05-08,,,unresolved,"Tharali and Karnaprayag, Chamoli",
+CB0069,"Chamoli, Tehri",UK,2016-05-28,30.4985956,79.6190537,nominatim,"Chamoli, Uttarakhand, India","Chamoli, Uttarakhand, India"
+CB0070,"Kemra, Kothiara, Tehri",UK,2016-05-28,,,unresolved,"Kemra, Kothiara, Tehri",
+CB0071,"Siliara, Kothiara, Tehri",UK,2016-05-28,,,unresolved,"Siliara, Kothiara, Tehri",
+CB0072,Pithoragarh and Chamoli,UK,2016-07-01,,,unresolved,Pithoragarh and Chamoli,
+CB0073,Tatalgaon and Bijrani near Chaukhutia,UK,2017-05-26,29.8856,79.3519,manual+manual,Chaukhutia area Almora; latitude.to (agent research),Chaukhutia area Almora; latitude.to (agent research)
+CB0074,"Kedarnath & Rambara, Rudraprayag",UK,2013-06-16,30.689893,79.0498442,nominatim,"Kedarnath & Rambara, Rudraprayag, Uttarakhand, India","Gaurikund Kedarnath Trek, Rambara, Ukhimath, Rudraprayag, Uttarakhand, India"
+CB0075,Haridwar,UK,2017-07-05,29.9384473,78.1452985,nominatim,"Haridwar, Uttarakhand, India","Haridwār, Hardwar, Haridwar, Uttarakhand, 249401, India"
+CB0076,"Thathri, Doda District",JK,2017-07-20,33.1075399,75.7743091,nominatim,"Thathri, Doda District, Jammu and Kashmir, India","Thathri, Doda, Jammu and Kashmir, India"
+CB0077,Pithoragarh,UK,2017-08-14,29.585871,80.215167,nominatim,"Pithoragarh, Uttarakhand, India","Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttarakhand, 262500, India"
+CB0078,Solan,UK,2017-08-14,30.9045,77.0967,nominatim_low_confidence+manual+manual,Solan town HP (known location); fixes wrong OSM resolution to Almora,Solan town HP (known location); fixes wrong OSM resolution to Almora
+CB0079,Chamoli,UK,2018-05-02,30.4985956,79.6190537,nominatim,"Chamoli, Uttarakhand, India","Chamoli, Uttarakhand, India"
+CB0080,Tehri,UK,2018-06-01,30.4026021,78.3883579,nominatim,"Tehri, Uttarakhand, India","Tehri, Tehri Garhwal, Uttarakhand, India"
+CB0081,Pithoragarh,UK,2018-07-02,29.585871,80.215167,nominatim,"Pithoragarh, Uttarakhand, India","Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttarakhand, 262500, India"
+CB0082,Dehradun,UK,2018-07-11,30.3255646,78.0436813,nominatim,"Dehradun, Uttarakhand, India","Dehradun, Uttarakhand, 248001, India"
+CB0083,Chamoli,UK,2018-07-16,30.4985956,79.6190537,nominatim,"Chamoli, Uttarakhand, India","Chamoli, Uttarakhand, India"
+CB0084,Uttarkashi,UK,2018-07-17,30.9635733,78.6362521,nominatim,"Uttarkashi, Uttarakhand, India","Uttarkashi, Uttarakhand, India"
+CB0085,"Malari village of Niti Ghati in Joshimath tehsil, Chamoli",UK,2018-07-19,30.6833,79.9,manual+manual,Malari village Niti valley Chamoli (known),Malari village Niti valley Chamoli (known)
+CB0086,"Chamoli, Almora",UK,2019-06-02,29.5993196,79.4409585,nominatim,"Chamoli, Almora, Uttarakhand, India","Chamoli, Pilkholi, Ranikhet, Almora, Uttarakhand, 263645, India"
+CB0087,"Rudra Prayag, Pauri, Uttarkashi",UK,2019-07-04,30.29,78.98,manual,Rudraprayag town; catalog label spans Rudra Prayag+Pauri+Uttarkashi - district-level approximation,Rudraprayag town; catalog label spans Rudra Prayag+Pauri+Uttarkashi - district-level approximation
+CB0088,Poonch,JK,2019-08-01,33.7670004,74.0957143,nominatim,"Poonch, Jammu and Kashmir, India","Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India"
+CB0089,"Rudra Prayag, Chamoli",UK,2019-08-07,30.29,78.98,manual,Rudraprayag town; 2019-08-07 Rudraprayag cloudburst cluster (Bhimtala area) - district-level approximation,Rudraprayag town; 2019-08-07 Rudraprayag cloudburst cluster (Bhimtala area) - district-level approximation
+CB0090,"Padmalla-Faldiya, Dewal block, Chamoli",UK,2019-08-08,30.1475,79.6224,manual+manual,Padmalla-Faldiya Dewal block Chamoli; village-directory,Padmalla-Faldiya Dewal block Chamoli; village-directory
+CB0091,"Tehri, Rudra Prayag",UK,2019-08-09,30.4026021,78.3883579,nominatim,"Tehri, Uttarakhand, India","Tehri, Tehri Garhwal, Uttarakhand, India"
+CB0092,Bageshwar,UK,2019-08-12,30.0087902,79.9280183,nominatim,"Bageshwar, Uttarakhand, India","Bageshwar, Uttarakhand, India"
+CB0093,"Tikochi, Makudi, Arakot, Uttarkashi",UK,2019-08-18,31.01447,77.99212,manual+manual,Arakot Mori tehsil Uttarkashi; indiamapia (agent research),Arakot Mori tehsil Uttarkashi; indiamapia (agent research)
+CB0094,Uttarkashi,UK,2019-08-23,30.9635733,78.6362521,nominatim,"Uttarkashi, Uttarakhand, India","Uttarkashi, Uttarakhand, India"
+CB0095,Almora,UK,2019-09-02,29.702651,79.4326318,nominatim,"Almora, Uttarakhand, India","Almora, Uttarakhand, India"
+CB0096,"Govindghat, Joshimath tehsil, Chamoli",UK,2019-09-06,30.6192257,79.5619683,nominatim,"Govindghat, Joshimath tehsil, Chamoli, Uttarakhand, India","Govindghat, Joshimath Tehsil, Chamoli, Uttarakhand, India"
+CB0097,Pithoragarh,UK,2019-09-06,29.585871,80.215167,nominatim,"Pithoragarh, Uttarakhand, India","Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttarakhand, 262500, India"
+CB0098,Dehradun,UK,2019-09-27,30.3255646,78.0436813,nominatim,"Dehradun, Uttarakhand, India","Dehradun, Uttarakhand, 248001, India"
+CB0099,Pithoragarh,UK,2020-07-14,29.585871,80.215167,nominatim,"Pithoragarh, Uttarakhand, India","Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttarakhand, 262500, India"
+CB0100,Chamoli,UK,2018-07-19,30.4985956,79.6190537,nominatim,"Chamoli, Uttarakhand, India","Chamoli, Uttarakhand, India"
+CB0101,Pithoragarh,UK,2020-07-19,29.585871,80.215167,nominatim,"Pithoragarh, Uttarakhand, India","Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttarakhand, 262500, India"
+CB0102,"Pithoragarh, Chamoli",UK,2020-07-28,30.22338,79.44843,nominatim_low_confidence+manual+manual,Chamoli-side Ghat Nandakini; catalog label Pithoragarh+Chamoli ambiguous,Chamoli-side Ghat Nandakini; catalog label Pithoragarh+Chamoli ambiguous
+CB0103,Tehri,UK,2020-08-09,30.4026021,78.3883579,nominatim,"Tehri, Uttarakhand, India","Tehri, Tehri Garhwal, Uttarakhand, India"
+CB0104,"Rudra Prayag, Bageshwar",UK,2020-08-10,30.39446,79.02293,manual+manual,Augustmuni Rudraprayag; geonames (agent research),Augustmuni Rudraprayag; geonames (agent research)
+CB0105,Dehradun,UK,2020-08-19,30.3255646,78.0436813,nominatim,"Dehradun, Uttarakhand, India","Dehradun, Uttarakhand, 248001, India"
+CB0106,"Gohar, Mandi",HP,2022-08-19,31.5781241,77.0454562,nominatim,"Gohar, Mandi, Himachal Pradesh, India","Gohar, Kutachi, Chachyot, Mandi, Himachal Pradesh, 175028, India"
+CB0107,Chamoli,UK,2020-08-25,30.4985956,79.6190537,nominatim,"Chamoli, Uttarakhand, India","Chamoli, Uttarakhand, India"
+CB0108,"Tehri, Uttarkashi, Rudra Prayag",UK,2021-05-03,30.57441,78.32766,nominatim_low_confidence+manual+manual,Chinyalisaur Uttarkashi; osm (agent research) - multi-district label,Chinyalisaur Uttarkashi; osm (agent research) - multi-district label
+CB0109,"Chamoli, Rudra Prayag",UK,2021-05-04,30.4985956,79.6190537,nominatim,"Chamoli, Uttarakhand, India","Chamoli, Uttarakhand, India"
+CB0110,Almora,UK,2021-05-05,29.702651,79.4326318,nominatim,"Almora, Uttarakhand, India","Almora, Uttarakhand, India"
+CB0111,Tehri,UK,2021-05-06,30.4026021,78.3883579,nominatim,"Tehri, Uttarakhand, India","Tehri, Tehri Garhwal, Uttarakhand, India"
+CB0112,Uttarkashi,UK,2021-05-07,30.9635733,78.6362521,nominatim,"Uttarkashi, Uttarakhand, India","Uttarkashi, Uttarakhand, India"
+CB0113,Tehri,UK,2021-05-11,30.4026021,78.3883579,nominatim,"Tehri, Uttarakhand, India","Tehri, Tehri Garhwal, Uttarakhand, India"
+CB0114,"Tehri, Chamoli",UK,2021-05-12,30.39086,78.4803,nominatim_low_confidence+manual+manual,Tehri town Tehri Garhwal; district-level approximation,Tehri town Tehri Garhwal; district-level approximation
+CB0115,"Dehradun, Chamoli",UK,2021-05-20,30.401779,79.3294015,nominatim,"Dehradun, Chamoli, Uttarakhand, India","MAHINDRA DEHRADUN PREMIER MOTORS, NH107A, Lālsānga, Gopeshwar, Chamoli Tehsil, Chamoli, Uttarakhand, 246401, India"
+CB0116,"Bangwadi Village, Pauri",UK,2021-05-30,30.02033,79.04986,manual+manual,Bagwadi Thalisain block Pauri; osm (agent research),Bagwadi Thalisain block Pauri; osm (agent research)
+CB0117,Bhagsu Nag in Dharamshala,HP,2021-07-12,32.2439811,76.3346023,nominatim_low_confidence,"Bhagsu Nag in Dharamshala, Himachal Pradesh, India","Bhagsu Nag Pool, Bhagsu Naag Waterfall Pathway, Upper Bhagsu, McLeod Ganj, Bhagsu, Dharamshala, Kangra, Himachal Pradesh, 176200, India"
+CB0118,Bageshwar,UK,2021-07-17,30.0087902,79.9280183,nominatim,"Bageshwar, Uttarakhand, India","Bageshwar, Uttarakhand, India"
+CB0119,Uttarkashi,UK,2021-07-19,30.9635733,78.6362521,nominatim,"Uttarkashi, Uttarakhand, India","Uttarkashi, Uttarakhand, India"
+CB0120,Dehradun and surrounding areas,UK,2021-07-27,30.32,78.03,manual+manual,Dehradun city; district-level approximation for 'Dehradun and surrounding areas',Dehradun city; district-level approximation for 'Dehradun and surrounding areas'
+CB0121,"Hunzar, Dachhan Area, Kishtwar",JK,2021-07-28,33.32135,76.28004,manual+manual,Dachhan Kishtwar JK; indiamapia (agent research),Dachhan Kishtwar JK; indiamapia (agent research)
+CB0122,"Challal, Kasol / Kullu",HP,2022-07-06,32.008,77.315,manual+manual,Kasol Parvati valley Kullu (known); agent coordinate appeared west of valley,Kasol Parvati valley Kullu (known); agent coordinate appeared west of valley
+CB0123,"Pahalgam, Amarnath Shrine Route",JK,2022-07-08,34.0322048,75.3226479,nominatim_low_confidence,"Pahalgam, Jammu and Kashmir, India","Pahalgam, Anantnag, Jammu and Kashmir, 192126, India"
+CB0124,"Chanaighad, Kullu",HP,2022-07-28,31.54767,77.53566,manual+manual,Chanaighad Baga Sarahan panchayat Kullu; osm (agent research),Chanaighad Baga Sarahan panchayat Kullu; osm (agent research)
+CB0125,"Kandhwara, Chamba",HP,2022-08-08,32.78946,76.05805,manual+manual,Kandhwara Chamba; geonames (agent research),Kandhwara Chamba; geonames (agent research)
+CB0126,"Chowari, Chamba",HP,2022-08-19,32.4323195,76.0107708,nominatim,"Chowari, Chamba, Himachal Pradesh, India","Chowari, Bhattiyat, Chamba, Himachal Pradesh, 176302, India"
+CB0127,"Dharedi, Chamba",HP,2022-09-25,32.48461,76.17771,manual+manual,Dharedi Mehla block Chamba; osm (agent research),Dharedi Mehla block Chamba; osm (agent research)
+CB0128,"Mangarh, Sirmaur",HP,2022-09-25,30.7502451,77.2517288,nominatim,"Mangarh, Sirmaur, Himachal Pradesh, India","mangarh, Pachhad, Sirmaur, Himachal Pradesh, 173024, India"
+CB0129,"Painka, Chamoli district",UK,2023-06-24,30.5706174,79.5888238,nominatim,"Painka, Chamoli district, Uttarakhand, India","Painka, Joshīmath, Joshimath Tehsil, Chamoli, Uttarakhand, India"
+CB0130,"Chal Village, Pithoragarh",UK,2023-07-06,30.17812,80.5813,manual+manual,Chal village Darma valley Dharchula Pithoragarh; osm (agent research),Chal village Darma valley Dharchula Pithoragarh; osm (agent research)
+CB0131,"Niti Valley, Joshimath-Malari",UK,2023-07-10,30.6833,79.9,manual+manual,Niti valley Joshimath-Malari Chamoli (known),Niti valley Joshimath-Malari Chamoli (known)
+CB0132,"Ungiya, Bageshwar",UK,2023-07-15,30.0836889,79.8852825,nominatim,"Ungiya, Bageshwar, Uttarakhand, India","Ungiya, Kapkot, Bageshwar, Uttarakhand, India"
+CB0133,"Kumtoli, Kapkot Tehsil",UK,2023-07-18,30.0493707,79.8544693,nominatim_low_confidence,"Kumtoli, Uttarakhand, India","Kumtoli, Kapkot, Bageshwar, Uttarakhand, 263632, India"
+CB0134,Raulim Thalisain,UK,2023-07-20,30.02033,79.04986,manual+manual,Rauli/Raulim Thalisain block Pauri; osm (agent research),Rauli/Raulim Thalisain block Pauri; osm (agent research)
+CB0135,"Amigarhi, Kotabagh",UK,2023-08-01,29.37737,79.45773,manual+manual,Amigarhi Kotabagh Nainital; geonames (agent research),Amigarhi Kotabagh Nainital; geonames (agent research)
+CB0136,"Gaurikund, Rudraprayag",UK,2023-08-04,30.6534016,79.0268198,nominatim,"Gaurikund, Rudraprayag, Uttarakhand, India","Gaurikund, Ukhimath, Rudraprayag, Uttarakhand, 246477, India"
+CB0137,"Maroda, Dhanolti",UK,2023-08-06,30.0390061,79.1188144,nominatim_low_confidence,"Maroda, Uttarakhand, India","Maroda, Thailisain, Pauri Garhwal, Uttarakhand, India"
+CB0138,"Lincholi, Kedarnath",UK,2023-08-13,30.706813,79.0662891,nominatim_low_confidence,"Lincholi, Kedarnath, Uttarakhand, India","Lincholi, Gaurikund Kedarnath Trek, Kedarnath, Ukhimath, Rudraprayag, Uttarakhand, India"
+CB0139,Pauri,UK,2023-08-13,30.0652314,78.7315716,nominatim,"Pauri, Uttarakhand, India","Pauri, Pauri Garhwal, Uttarakhand, India"
+CB0140,"Jalla Gadera, Uttarkashi",UK,2023-08-14,31.07196,77.86445,manual+manual,Jalla gadera Mori Uttarkashi; geonames (agent research),Jalla gadera Mori Uttarkashi; geonames (agent research)
+CB0141,"Aamsaur Village, Pauri",UK,2023-08-22,29.78609,78.5746,manual+manual,Amsaur Kotdwara Pauri Garhwal; indiamapia (agent research),Amsaur Kotdwara Pauri Garhwal; indiamapia (agent research)
+CB0142,"Aukhlyun, Mohan Dhai, Almora",UK,2023-09-12,29.5971,79.6591,manual+manual,Almora town; catalog says Almora but only Okhalyun found is Pauri - flagged,Almora town; catalog says Almora but only Okhalyun found is Pauri - flagged
+CB0143,"Palchan, Kullu",HP,2024-07-25,32.3095152,77.1758334,nominatim,"Palchan, Kullu, Himachal Pradesh, India","Palchan, Manali, Kullu, Himachal Pradesh, 175103, India"
+CB0144,Gaurikund-Kedarnath,UK,2024-07-31,30.55,79.07,nominatim_low_confidence+manual+manual,Gaurikund-Kedarnath Rudraprayag (known),Gaurikund-Kedarnath Rudraprayag (known)
+CB0145,"Kullu, Mandi, Shimla",HP,2024-07-31,31.9578974,77.1089232,nominatim,"Kullu, Himachal Pradesh, India","Kullu, Himachal Pradesh, 175100, India"
+CB0146,"Kawcherwan, Ganderbal",JK,2024-08-04,34.26361,74.90341,manual+manual,Kangan Ganderbal JK; osm (agent research),Kangan Ganderbal JK; osm (agent research)
+CB0018,Okhimath-Rudraprayag,UK,1998-08-11,,,unresolved,Okhimath-Rudraprayag,

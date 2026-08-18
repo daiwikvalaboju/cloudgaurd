@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Historical Events — CloudGuard</title>
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/responsive.css">
+<link rel="stylesheet" href="/css/atmosphere.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body data-atmosphere="soft">
+<div class="site-content">
+<nav class="navbar">
+  <a href="/" class="navbar-brand"><img src="/img/logo-mark.svg" alt="" class="navbar-logo" width="32" height="32">CloudGuard</a>
+  <button class="navbar-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.navbar-links').classList.toggle('open')">&#9776;</button>
+  <ul class="navbar-links">
+    <li><a href="/">Platform</a></li>
+    <li><a href="/forecast.html">Forecast</a></li>
+    <li><a href="/events.html" class="active">Historical Events</a></li>
+    <li><a href="/technology.html">Technology</a></li>
+    <li><a href="/forecast.html" class="navbar-cta">Check Risk</a></li>
+  </ul>
+</nav>
+
+<main class="container" style="padding-top:var(--space-xl);padding-bottom:var(--space-2xl)">
+  <div class="section-header reveal" style="text-align:left">
+    <p class="eyebrow">Historical Intelligence</p>
+    <h1 class="display-heading" style="font-size:clamp(2.2rem,4.4vw,3.6rem)">Historical Extreme<br>Rainfall Intelligence</h1>
+    <p style="color:var(--text-secondary);margin-top:var(--space-sm)" id="catalog-subhead">Events sourced from peer-reviewed research (Pareta &amp; Pareta 2025, Khanduri 2020), government reports, and state disaster management authorities. Every event traceable to a source — never fabricated.</p>
+  </div>
+
+  <!-- Filters -->
+  <div style="display:flex;gap:var(--space-md);flex-wrap:wrap;margin:var(--space-lg) 0">
+    <div class="form-group" style="min-width:220px">
+      <label class="form-label" for="state-filter">State / Union Territory</label>
+      <select id="state-filter" class="form-select"><option value="">All India</option></select>
+    </div>
+    <div class="form-group" style="min-width:140px">
+      <label class="form-label" for="year-filter">Year</label>
+      <select id="year-filter" class="form-select"><option value="">All years</option></select>
+    </div>
+    <div class="form-group" style="min-width:160px">
+      <label class="form-label" for="confidence-filter">Confidence</label>
+      <select id="confidence-filter" class="form-select">
+        <option value="">All levels</option>
+        <option value="high">High</option>
+        <option value="medium">Medium</option>
+        <option value="low">Low</option>
+      </select>
+    </div>
+  </div>
+
+  <p class="events-summary" id="events-summary" aria-live="polite">Loading catalog…</p>
+
+  <!-- Map -->
+  <div id="events-map" class="map-container"></div>
+
+  <!-- Table -->
+  <div style="overflow-x:auto;margin-top:var(--space-lg)">
+    <table class="events-table">
+      <caption class="sr-only">Catalogued cloudburst and extreme-rainfall events across India</caption>
+      <thead>
+        <tr>
+          <th scope="col">Date</th><th scope="col">Location</th><th scope="col">District</th>
+          <th scope="col">State / UT</th><th scope="col">Region</th><th scope="col">Rainfall</th>
+          <th scope="col">Confidence</th><th scope="col">Status</th><th scope="col">Source</th>
+        </tr>
+      </thead>
+      <tbody id="events-tbody"></tbody>
+    </table>
+  </div>
+  <p id="events-empty" class="events-empty" hidden></p>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p class="footer-disclaimer">CloudGuard is a model-based decision-support platform and does not replace official meteorological warnings. Verify operational decisions with the India Meteorological Department and relevant authorities.</p>
+    <div class="footer-bottom" style="border-top:none;margin-top:0">
+      <p>&copy; CloudGuard — Data sourced from peer-reviewed research.</p>
+      <p><a href="/technology.html">Technology</a></p>
+    </div>
+  </div>
+</footer>
+</div><!-- /.site-content -->
+
+<script src="/js/atmosphere.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/map.js"></script>
+<script src="/js/interactions.js"></script>
+<script>
+let _allEvents = [];
+let _map = null;
+let _markerLayer = null;
+
+// The catalog mixes confirmed cloudbursts with extreme-rainfall reports that
+// were never confirmed as cloudbursts. The two must stay visibly distinct.
+const isVerified = e => (e.verification_status || '').toUpperCase().startsWith('VERIFIED');
+
+// State names always come from the API (api/states.py), never from a second
+// copy in the frontend. Codes like "UK" must never reach the interface.
+const stateOf = e => e.state_name || e.state || '';
+
+const esc = s => String(s == null ? '' : s)
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+// A gap in the source is shown as a gap, never filled in.
+const missing = label => `<span class="cell-muted">${label}</span>`;
+
+document.addEventListener('DOMContentLoaded', loadEvents);
+
+async function loadEvents() {
+  try {
+    _allEvents = await API.events();
+
+    const verified = _allEvents.filter(isVerified).length;
+    const years = _allEvents.map(e => e.date).filter(Boolean).map(d => d.slice(0, 4)).sort();
+    document.getElementById('catalog-subhead').textContent =
+      `${verified} verified cloudburst events and ${_allEvents.length - verified} unconfirmed ` +
+      `extreme-rainfall reports (${years[0]}\u2013${years[years.length - 1]}), sourced from ` +
+      `peer-reviewed research (Pareta & Pareta 2025, Khanduri 2020), government reports, and ` +
+      `state disaster management authorities. Every event traceable to a source \u2014 never fabricated.`;
+
+    populateFilters(years);
+    ['state-filter', 'year-filter', 'confidence-filter'].forEach(id => {
+      document.getElementById(id).addEventListener('change', render);
+    });
+
+    initMap();
+    render();
+  } catch (err) {
+    console.error('Events load failed:', err);
+    document.getElementById('events-summary').textContent =
+      'Event catalog is temporarily unavailable.';
+  }
+}
+
+function populateFilters(years) {
+  // Only offer states that actually appear in the catalog, listed by full name.
+  const names = [...new Set(_allEvents.map(stateOf).filter(Boolean))].sort();
+  const stateSel = document.getElementById('state-filter');
+  names.forEach(n => {
+    const o = document.createElement('option');
+    o.value = n; o.textContent = n;
+    stateSel.appendChild(o);
+  });
+
+  const yearSel = document.getElementById('year-filter');
+  [...new Set(years)].sort((a, b) => b - a).forEach(y => {
+    const o = document.createElement('option');
+    o.value = y; o.textContent = y;
+    yearSel.appendChild(o);
+  });
+}
+
+function currentFilters() {
+  return {
+    state: document.getElementById('state-filter').value,
+    year: document.getElementById('year-filter').value,
+    confidence: document.getElementById('confidence-filter').value,
+  };
+}
+
+function render() {
+  const f = currentFilters();
+  const rows = _allEvents.filter(e =>
+    (!f.state || stateOf(e) === f.state) &&
+    (!f.year || (e.date || '').slice(0, 4) === f.year) &&
+    (!f.confidence || (e.confidence || '').toLowerCase() === f.confidence));
+
+  const verified = rows.filter(isVerified).length;
+  document.getElementById('events-summary').innerHTML = rows.length
+    ? `<span><strong>${rows.length}</strong> events</span>` +
+      `<span><strong>${verified}</strong> verified cloudbursts</span>` +
+      `<span><strong>${rows.length - verified}</strong> unconfirmed reports</span>`
+    : '';
+
+  const empty = document.getElementById('events-empty');
+  if (!rows.length) {
+    empty.hidden = false;
+    // Absence of a catalogued event is not evidence that none occurred.
+    empty.textContent = f.state
+      ? `No verified cloudburst events currently catalogued for ${f.state} under these filters. ` +
+        `This reflects the coverage of the source catalog, not the absence of cloudbursts.`
+      : 'No events match the selected filters.';
+  } else {
+    empty.hidden = true;
+  }
+
+  renderTable(rows);
+  renderMarkers(rows);
+}
+
+function renderTable(rows) {
+  document.getElementById('events-tbody').innerHTML = rows.map(e => `
+    <tr>
+      <td>${esc(e.date) || missing('Unknown')}</td>
+      <td><strong>${esc(e.location)}</strong></td>
+      <td>${e.district ? esc(e.district) : missing('Not recorded')}</td>
+      <td>${esc(stateOf(e))}</td>
+      <td>${e.region ? esc(e.region) : missing('Not recorded')}</td>
+      <td>${e.rainfall ? esc(e.rainfall) : missing('Not available in source')}</td>
+      <td><span class="chip">${esc(e.confidence || 'unstated')}</span></td>
+      <td><span class="chip ${isVerified(e) ? 'chip-verified' : 'chip-unconfirmed'}">${isVerified(e) ? 'Verified' : 'Unconfirmed'}</span></td>
+      <td style="font-size:0.8rem;max-width:220px">${e.source ? esc(e.source) : missing('Source information unavailable')}</td>
+    </tr>
+  `).join('');
+}
+
+function initMap() {
+  _map = L.map('events-map', { center: [22.5, 82], zoom: 5, zoomControl: true, attributionControl: true });
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18
+  }).addTo(_map);
+  setTimeout(() => _map.invalidateSize(), 200);
+}
+
+function renderMarkers(rows) {
+  if (!_map) return;
+  if (_markerLayer) _map.removeLayer(_markerLayer);   // avoid stacking layers per render
+  _markerLayer = L.layerGroup().addTo(_map);
+
+  rows.forEach(e => {
+    if (e.lat == null || e.lon == null) return;
+    const v = isVerified(e);
+    const fill = v ? '#ef4444' : '#f59e0b';
+    const edge = v ? '#fca5a5' : '#fcd34d';
+    const icon = L.divIcon({
+      className: 'event-marker',
+      html: `<div style="width:8px;height:8px;background:${fill};border:1px solid ${edge};border-radius:50%;opacity:0.85"></div>`,
+      iconSize: [8, 8], iconAnchor: [4, 4]
+    });
+    const place = [e.district ? esc(e.district) + ' District' : null, esc(stateOf(e)) + ', India']
+      .filter(Boolean).join('<br>');
+    L.marker([e.lat, e.lon], { icon }).addTo(_markerLayer).bindPopup(
+      `<div style="font-size:11px;letter-spacing:0.08em;text-transform:uppercase;opacity:0.7">` +
+      `${v ? 'Cloudburst Event' : 'Unconfirmed Report'}</div>` +
+      `<b>${esc(e.location)}</b><br>${place}` +
+      `<hr style="margin:6px 0;opacity:0.2">` +
+      `<div style="font-size:12px">Date: ${esc(e.date) || 'Unknown'}</div>` +
+      `<div style="font-size:12px">Rainfall: ${e.rainfall ? esc(e.rainfall) : 'Not available in source'}</div>` +
+      `<div style="font-size:12px">Confidence: ${esc(e.confidence || 'unstated')}</div>` +
+      `<div style="font-size:12px">Source: ${e.source ? esc(e.source) : 'Source information unavailable'}</div>`
+    );
+  });
+
+  const bounds = rows.filter(e => e.lat != null && e.lon != null).map(e => [e.lat, e.lon]);
+  if (bounds.length) _map.fitBounds(bounds, { padding: [30, 30] });
+}
+</script>
+</body>
+</html>

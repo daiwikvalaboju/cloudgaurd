@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>History — CloudGuard</title>
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/responsive.css">
+<link rel="stylesheet" href="/css/atmosphere.css">
+</head>
+<body data-atmosphere="minimal">
+<div class="site-content">
+<nav class="navbar">
+  <a href="/" class="navbar-brand"><img src="/img/logo-mark.svg" alt="" class="navbar-logo" width="32" height="32">CloudGuard</a>
+  <button class="navbar-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.navbar-links').classList.toggle('open')">&#9776;</button>
+  <ul class="navbar-links">
+    <li><a href="/">Platform</a></li>
+    <li><a href="/forecast.html">Forecast</a></li>
+    <li><a href="/events.html">Historical Events</a></li>
+    <li><a href="/technology.html">Technology</a></li>
+    <li><a href="/forecast.html" class="navbar-cta">Check Risk</a></li>
+  </ul>
+</nav>
+
+<main class="container" style="padding-top:var(--space-xl);padding-bottom:var(--space-2xl)">
+  <div class="section-header reveal" style="text-align:left">
+    <p class="eyebrow">History</p>
+    <h1 class="display-heading" style="font-size:clamp(2.2rem,4.4vw,3.6rem)">Your Recent Activity</h1>
+    <p style="color:var(--text-secondary);margin-top:var(--space-sm)">Stored locally in your browser. No account required. No data sent to any server.</p>
+  </div>
+
+  <!-- Recent Locations -->
+  <section style="margin-top:var(--space-xl)">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <h2>Recent Locations</h2>
+      <button class="btn btn-ghost btn-sm" onclick="clearRecent()">Clear All</button>
+    </div>
+    <div id="recent-list" style="margin-top:var(--space-md);display:flex;flex-direction:column;gap:var(--space-sm)"></div>
+    <p id="recent-empty" style="color:var(--text-muted);margin-top:var(--space-md);display:none">No recent locations. <a href="/forecast.html">Check a location</a> to get started.</p>
+  </section>
+
+  <!-- Prediction History -->
+  <section style="margin-top:var(--space-2xl)">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <h2>Prediction History</h2>
+      <button class="btn btn-ghost btn-sm" onclick="clearPredictions()">Clear All</button>
+    </div>
+    <div id="pred-list" style="margin-top:var(--space-md);display:flex;flex-direction:column;gap:var(--space-sm)"></div>
+    <p id="pred-empty" style="color:var(--text-muted);margin-top:var(--space-md);display:none">No prediction history yet.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p class="footer-disclaimer">CloudGuard is a model-based decision-support platform and does not replace official meteorological warnings. Verify operational decisions with the India Meteorological Department and relevant authorities.</p>
+    <div class="footer-bottom" style="border-top:none;margin-top:0">
+      <p>&copy; CloudGuard — History stored locally in your browser.</p>
+      <p><a href="/forecast.html">Forecast</a></p>
+    </div>
+  </div>
+</footer>
+</div><!-- /.site-content -->
+
+<script src="/js/atmosphere.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/location.js"></script>
+<script src="/js/interactions.js"></script>
+<script>
+function badgeClass(level) {
+  if (!level) return 'badge-low';
+  if (level.includes('WARNING')) return 'badge-very-high';
+  if (level.includes('ELEVATED')) return 'badge-elevated';
+  return 'badge-low';
+}
+
+function renderRecent() {
+  const recent = History.getRecent();
+  const list = document.getElementById('recent-list');
+  const empty = document.getElementById('recent-empty');
+  if (!recent.length) { list.innerHTML = ''; empty.style.display = 'block'; return; }
+  empty.style.display = 'none';
+  list.innerHTML = recent.map(r => {
+    const ago = timeAgo(r.timestamp);
+    const score = r.riskScore != null ? (r.riskScore * 100).toFixed(1) + ' / 100' : '—';
+    const level = r.riskLevel || 'LOW';
+    return `<div class="history-card">
+      <div class="hc-info">
+        <div class="hc-place">${r.place}</div>
+        <div class="hc-detail">${[r.district, r.state].filter(Boolean).join(', ')} · ${r.lat.toFixed(4)}, ${r.lon.toFixed(4)}</div>
+        <div class="hc-detail">Last checked: ${ago} · Risk: <span class="badge ${badgeClass(level)}" style="font-size:0.65rem">${level}</span></div>
+      </div>
+      <div class="hc-actions">
+        <a href="/forecast.html?lat=${r.lat}&lon=${r.lon}" class="btn btn-primary btn-sm">View</a>
+        <button class="btn btn-ghost btn-sm" onclick="removeRecent(${r.lat},${r.lon})">Remove</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function renderPredictions() {
+  const preds = History.getPredictions();
+  const list = document.getElementById('pred-list');
+  const empty = document.getElementById('pred-empty');
+  if (!preds.length) { list.innerHTML = ''; empty.style.display = 'block'; return; }
+  empty.style.display = 'none';
+  list.innerHTML = preds.slice(0, 50).map(p => {
+    const ago = timeAgo(p.timestamp);
+    const score = p.riskScore != null ? (p.riskScore * 100).toFixed(1) + ' / 100' : '—';
+    const level = p.riskLevel || 'LOW';
+    return `<div class="history-card">
+      <div class="hc-info">
+        <div class="hc-place">${p.place} <span class="badge ${badgeClass(level)}" style="font-size:0.65rem">${level}</span></div>
+        <div class="hc-detail">${p.state || ''} · ${p.lat.toFixed(4)}, ${p.lon.toFixed(4)}</div>
+        <div class="hc-detail">Target: ${p.targetDate} · Score: ${score} · ${ago}</div>
+      </div>
+      <div class="hc-actions">
+        <a href="/forecast.html?lat=${p.lat}&lon=${p.lon}" class="btn btn-primary btn-sm">Forecast</a>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function timeAgo(ts) {
+  const diff = Date.now() - ts;
+  if (diff < 60000) return 'just now';
+  if (diff < 3600000) return Math.floor(diff / 60000) + 'm ago';
+  if (diff < 86400000) return Math.floor(diff / 3600000) + 'h ago';
+  return Math.floor(diff / 86400000) + 'd ago';
+}
+
+function clearRecent() { History._set(History.KEYS.recent, []); renderRecent(); }
+function clearPredictions() { History.clearPredictions(); renderPredictions(); }
+function removeRecent(lat, lon) { History.removeRecent(lat, lon); renderRecent(); }
+
+renderRecent();
+renderPredictions();
+</script>
+</body>
+</html>

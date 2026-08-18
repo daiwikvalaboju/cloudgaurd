@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technology — CloudGuard</title>
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/responsive.css">
+<link rel="stylesheet" href="/css/atmosphere.css">
+</head>
+<body data-atmosphere="minimal">
+<div class="site-content">
+<nav class="navbar">
+  <a href="/" class="navbar-brand"><img src="/img/logo-mark.svg" alt="" class="navbar-logo" width="32" height="32">CloudGuard</a>
+  <button class="navbar-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.navbar-links').classList.toggle('open')">&#9776;</button>
+  <ul class="navbar-links">
+    <li><a href="/">Platform</a></li>
+    <li><a href="/forecast.html">Forecast</a></li>
+    <li><a href="/events.html">Historical Events</a></li>
+    <li><a href="/technology.html" class="active">Technology</a></li>
+    <li><a href="/forecast.html" class="navbar-cta">Check Risk</a></li>
+  </ul>
+</nav>
+
+<main class="container" style="padding-top:var(--space-xl);padding-bottom:var(--space-2xl)">
+  <div class="section-header reveal" style="text-align:left">
+    <p class="eyebrow">Technology</p>
+    <h1 class="display-heading" style="font-size:clamp(2.2rem,4.4vw,3.6rem)">Built on Weather Science.<br>Powered by Machine Learning.</h1>
+    <p style="color:var(--text-secondary);margin-top:var(--space-sm)">Transparent methodology — every number below comes from actual model evaluation on an unseen held-out test set.</p>
+  </div>
+
+  <!-- Weather Model -->
+  <section style="margin-top:var(--space-2xl)" id="weather-model">
+    <h2>Weather Model</h2>
+    <div class="grid-3" style="margin-top:var(--space-lg)">
+      <div class="tech-card">
+        <h3>Numerical Weather Prediction</h3>
+        <div class="tc-value">ECMWF IFS HRES</div>
+        <p>European Centre for Medium-Range Weather Forecasts Integrated Forecasting System — High Resolution. One of the world's leading global weather prediction models.</p>
+      </div>
+      <div class="tech-card">
+        <h3>Data Delivery</h3>
+        <div class="tc-value">Open-Meteo</div>
+        <p>Weather data delivered via the Open-Meteo API, providing access to ECMWF IFS HRES forecast and historical archive data.</p>
+      </div>
+      <div class="tech-card">
+        <h3>Weather Variables</h3>
+        <div class="tc-value" id="tech-vars">13</div>
+        <p id="tech-var-list">Loading...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ML Model -->
+  <section style="margin-top:var(--space-2xl)" id="ml-model">
+    <h2>Machine Learning Model</h2>
+    <div class="grid-2" style="margin-top:var(--space-lg)">
+      <div class="tech-card">
+        <h3>Algorithm</h3>
+        <div class="tc-value" id="tech-model-name">Loading...</div>
+        <p id="tech-model-type">Gradient boosted decision trees for tabular weather-feature data.</p>
+      </div>
+      <div class="tech-card">
+        <h3>Features</h3>
+        <div class="tc-value" id="tech-features">45</div>
+        <p>Engineered from 72-hour IFS forecast windows: precipitation statistics, cloud cover, humidity, temperature, pressure, and wind patterns.</p>
+      </div>
+      <div class="tech-card">
+        <h3>Training Events</h3>
+        <div class="tc-value" id="tech-events">—</div>
+        <p id="tech-events-note">Verified cloudburst events with paired 72-hour IFS weather windows, used to fit the deployed model.</p>
+      </div>
+      <div class="tech-card">
+        <h3>Negative Samples</h3>
+        <div class="tc-value" id="tech-negatives">—</div>
+        <p id="tech-negatives-note">Non-event monsoon days selected with anti-contamination rules (±3 days from any known event).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Selection Methodology -->
+  <section style="margin-top:var(--space-2xl)" id="methodology">
+    <h2>Selection Methodology</h2>
+    <div class="card card-lg" style="margin-top:var(--space-lg)">
+      <p style="color:var(--text-secondary);line-height:1.7" id="tech-selection">Loading...</p>
+    </div>
+  </section>
+
+  <!-- Test Performance -->
+  <section style="margin-top:var(--space-2xl)" id="performance">
+    <h2>Unseen Test Set Performance</h2>
+    <p style="color:var(--text-secondary);margin-top:var(--space-sm)">Metrics from a held-out test set (2023–2024) that was never used for model selection, feature engineering, or threshold tuning.</p>
+    <div class="card" id="dataset-note" style="margin-top:var(--space-md);border-color:var(--border-light);display:none">
+      <p style="font-size:0.85rem;color:var(--text-secondary);line-height:1.6">
+        <strong style="color:var(--text-primary)">Data provenance:</strong>
+        <span id="dataset-note-text"></span>
+      </p>
+    </div>
+    <div class="grid-4" style="margin-top:var(--space-lg)" id="perf-grid"></div>
+
+    <div style="margin-top:var(--space-xl)">
+      <h3>Operating Points</h3>
+      <div style="overflow-x:auto;margin-top:var(--space-md)">
+        <table class="events-table" id="op-table">
+          <thead><tr><th>Operating Point</th><th>Threshold</th><th>Precision</th><th>Recall</th><th>F1</th><th>FNR</th><th>FAR</th></tr></thead>
+          <tbody id="op-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:var(--space-xl);border-color:var(--border-light)">
+      <p style="font-size:0.85rem;color:var(--text-secondary);line-height:1.6" id="base-rate-note">
+        <strong style="color:var(--text-primary)">Base-rate note:</strong> Loading…
+      </p>
+    </div>
+  </section>
+
+  <!-- Limitations -->
+  <section style="margin-top:var(--space-2xl)" id="transparency">
+    <h2>Model Transparency</h2>
+    <div class="card card-lg" style="margin-top:var(--space-lg)">
+      <h3 style="margin-bottom:var(--space-md)">Limitations</h3>
+      <ul id="tech-limitations" style="list-style:none;padding:0;display:flex;flex-direction:column;gap:10px"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p class="footer-disclaimer">CloudGuard is a model-based decision-support platform and does not replace official meteorological warnings. Verify operational decisions with the India Meteorological Department and relevant authorities.</p>
+    <div class="footer-bottom" style="border-top:none;margin-top:0">
+      <p>&copy; CloudGuard — Transparent by design.</p>
+      <p><a href="/forecast.html">Forecast</a></p>
+    </div>
+  </div>
+</footer>
+</div><!-- /.site-content -->
+
+<script src="/js/atmosphere.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/interactions.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+  try {
+    const info = await API.modelInfo();
+    document.getElementById('tech-model-name').textContent = info.model_name;
+    document.getElementById('tech-model-type').textContent = info.model_type + '. ' + info.selection_method + '.';
+    document.getElementById('tech-features').textContent = info.features_count;
+
+    // Deployed-model counts. Kept distinct from the (larger) current dataset:
+    // see info.dataset / info.event_catalog.
+    const train = info.training_split;
+    document.getElementById('tech-events').textContent = info.training_events;
+    document.getElementById('tech-events-note').textContent =
+      `Verified cloudburst events with paired 72-hour IFS weather windows (${info.training_years}), used to fit the deployed model. The full catalog holds ${info.event_catalog.verified} verified events; ${info.dataset.positives} have weather windows.`;
+    document.getElementById('tech-negatives').textContent = info.training_negatives;
+    document.getElementById('tech-negatives-note').textContent =
+      `${Math.round(info.training_negatives / info.training_events)}:1 ratio — non-event monsoon days selected with anti-contamination rules (±3 days from any known event).`;
+    document.getElementById('tech-selection').textContent =
+      `${info.selection_method}. Trained on ${train.n} samples (${train.positives} events, ${train.negatives} negatives; ${info.training_years}). Validation: ${info.validation_split}. Test: ${info.test_split}.`;
+
+    if (info.model_is_behind_dataset) {
+      document.getElementById('dataset-note').style.display = '';
+      document.getElementById('dataset-note-text').textContent = info.dataset_note;
+    }
+
+    const vars = info.weather_variables.map(v => v.replace(/_/g, ' ')).join(', ');
+    document.getElementById('tech-var-list').textContent = vars;
+
+    const tm = info.test_metrics;
+    document.getElementById('perf-grid').innerHTML = `
+      <div class="tech-card" style="text-align:center"><div class="tc-value">${tm.pr_auc}</div><h3>PR-AUC</h3><p>Precision-Recall AUC (base rate ${tm.base_rate})</p></div>
+      <div class="tech-card" style="text-align:center"><div class="tc-value">${tm.roc_auc}</div><h3>ROC-AUC</h3><p>Receiver Operating Characteristic AUC</p></div>
+      <div class="tech-card" style="text-align:center"><div class="tc-value">${tm.brier}</div><h3>Brier Score</h3><p>Lower is better (0 = perfect)</p></div>
+      <div class="tech-card" style="text-align:center"><div class="tc-value">${tm.test_positives}/${tm.test_total}</div><h3>Test Events</h3><p>Positive events in held-out test set</p></div>
+    `;
+
+    document.getElementById('tech-limitations').innerHTML = info.limitations.map(l =>
+      `<li style="display:flex;gap:10px;align-items:start"><span style="color:var(--risk-elevated);font-size:0.9rem">●</span><span style="color:var(--text-secondary);font-size:0.9rem">${l}</span></li>`
+    ).join('');
+
+    // Operating points come straight from the evaluation artifact, so the
+    // table can never disagree with the thresholds the predictor applies.
+    const rows = info.operating_points.map(op => `
+      <tr><td>${op.name}</td><td>${op.threshold}</td><td>${op.precision}</td><td>${op.recall}</td><td>${op.f1}</td><td>${op.false_negative_rate}</td><td>${op.false_alarm_rate}</td></tr>
+    `).join('');
+    document.getElementById('op-tbody').innerHTML = rows + `
+      <tr><td colspan="7" style="color:var(--text-muted);font-style:italic">Recall ≥ 0.70 target: not achievable (max validation recall: 0.57)</td></tr>
+    `;
+
+    const f1 = info.operating_points[0];
+    const pct = (x, dp = 0) => (x * 100).toFixed(dp) + '%';
+    document.getElementById('base-rate-note').innerHTML =
+      `<strong style="color:var(--text-primary)">Base-rate note:</strong> The test set has a ${pct(tm.base_rate, 1)} event rate (${Math.round(info.training_negatives / info.training_events)}:1 sampling). At the F1-max operating point that is ${f1.tp} correct warnings against ${f1.fp} false alarms. At natural cloudburst frequencies (1–2% per cell-day) precision falls further — roughly ${pct(info.precision_at_natural_base_rate['q=0.02'])} at a 2% base rate. The model is a screening tool — not an autonomous alert trigger.`;
+  } catch(e) { console.error('Tech page error:', e); }
+});
+</script>
+</body>
+</html>

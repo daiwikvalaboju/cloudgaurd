@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CloudGuard — AI-Powered Cloudburst Risk Intelligence for India</title>
+<meta name="description" content="CloudGuard combines ECMWF IFS HRES weather forecasts, engineered atmospheric features and a machine-learning model into location-specific cloudburst risk intelligence for India.">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/responsive.css">
+<link rel="stylesheet" href="/css/atmosphere.css">
+<link rel="stylesheet" href="/css/story.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body data-atmosphere="strong">
+<div class="site-content">
+
+<!-- NAVBAR -->
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <a href="/" class="navbar-brand">
+    <img src="/img/logo-mark.svg" alt="" class="navbar-logo" width="32" height="32">
+    CloudGuard
+  </a>
+  <button class="navbar-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.navbar-links').classList.toggle('open')">&#9776;</button>
+  <ul class="navbar-links">
+    <li><a href="/">Platform</a></li>
+    <li><a href="/forecast.html">Forecast</a></li>
+    <li><a href="/events.html">Historical Events</a></li>
+    <li><a href="/technology.html">Technology</a></li>
+    <li><a href="/forecast.html" class="navbar-cta">Check Risk</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="platform">
+  <div class="container-wide hero-grid">
+    <div>
+      <p class="eyebrow">Cloudburst Risk Intelligence</p>
+      <h1 class="display-heading">SEE THE RISK<br>BEFORE THE<br><span class="gradient-text">RAINFALL.</span></h1>
+      <p class="lead">CloudGuard combines high-resolution weather forecasts, engineered atmospheric features and machine learning to generate location-specific cloudburst risk intelligence for India.</p>
+      <div class="hero-actions">
+        <a href="/forecast.html" class="btn btn-primary">Check Risk</a>
+        <a href="/events.html" class="btn btn-secondary">Explore Historical Events</a>
+      </div>
+      <p class="hero-credibility">Powered by ECMWF IFS HRES numerical weather forecasts and a gradient-boosted machine-learning model. CloudGuard does not claim guaranteed prediction or calibrated event probability.</p>
+      <!-- Weather reach and ML validation are different things and are never merged. -->
+      <dl class="coverage-split" id="coverage-split">
+        <div>
+          <dt>Weather coverage</dt>
+          <dd id="coverage-weather">All of India — ECMWF IFS HRES</dd>
+        </div>
+        <div>
+          <dt>ML validated coverage</dt>
+          <dd id="coverage-ml">Indian Himalayan Region only</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="hero-visual">
+      <div class="atmos-orb" id="atmos-orb" aria-hidden="true">
+        <svg viewBox="0 0 400 400">
+          <defs>
+            <radialGradient id="orbGlow" cx="50%" cy="42%" r="60%">
+              <stop offset="0%" stop-color="#38d5ff" stop-opacity="0.32"/>
+              <stop offset="55%" stop-color="#0f5c82" stop-opacity="0.14"/>
+              <stop offset="100%" stop-color="#0b1c2b" stop-opacity="0"/>
+            </radialGradient>
+            <clipPath id="orbClip"><circle cx="200" cy="200" r="150"/></clipPath>
+          </defs>
+          <circle class="orb-glow" cx="200" cy="200" r="190"/>
+          <g class="orb-core">
+            <circle class="orb-ring" cx="200" cy="200" r="150"/>
+            <circle class="orb-ring" cx="200" cy="200" r="118"/>
+            <circle class="orb-ring-sweep" cx="200" cy="200" r="150"/>
+            <!-- geographic grid: latitude ellipses + longitude arcs -->
+            <g class="orb-grid">
+              <ellipse cx="200" cy="200" rx="150" ry="46"/>
+              <ellipse cx="200" cy="200" rx="150" ry="92"/>
+              <ellipse class="orb-grid-strong" cx="200" cy="200" rx="150" ry="150"/>
+              <ellipse cx="200" cy="200" rx="46" ry="150"/>
+              <ellipse cx="200" cy="200" rx="92" ry="150"/>
+            </g>
+            <g clip-path="url(#orbClip)">
+              <line class="orb-rain" x1="150" y1="150" x2="146" y2="176" style="animation-delay:0s"/>
+              <line class="orb-rain" x1="200" y1="130" x2="196" y2="156" style="animation-delay:0.4s"/>
+              <line class="orb-rain" x1="240" y1="160" x2="236" y2="186" style="animation-delay:0.8s"/>
+              <line class="orb-rain" x1="180" y1="200" x2="176" y2="226" style="animation-delay:1.2s"/>
+              <line class="orb-rain" x1="230" y1="220" x2="226" y2="246" style="animation-delay:1.6s"/>
+              <line class="orb-rain" x1="165" y1="240" x2="161" y2="266" style="animation-delay:0.2s"/>
+              <line class="orb-rain" x1="210" y1="180" x2="206" y2="206" style="animation-delay:1.9s"/>
+            </g>
+            <!-- location signals -->
+            <circle class="orb-node" cx="150" cy="176" r="3.5"/>
+            <circle class="orb-node-pulse" cx="150" cy="176" r="4"/>
+            <circle class="orb-node" cx="238" cy="214" r="3"/>
+            <circle class="orb-node-pulse" cx="238" cy="214" r="4"/>
+          </g>
+        </svg>
+      </div>
+      <div class="hero-data-panel">
+        <div class="hdp-head"><span class="hdp-dot" aria-hidden="true"></span>CloudGuard Risk Engine<span class="demo-tag">Demo visualization</span></div>
+        <dl class="hdp-rows">
+          <div><dt>Location</dt><dd>Chennai, Tamil Nadu</dd></div>
+          <div><dt>Weather signal</dt><dd>Heavy rainfall</dd></div>
+          <div><dt>Risk score</dt><dd>6.7&nbsp;/&nbsp;100</dd></div>
+          <div><dt>Status</dt><dd><span class="badge badge-elevated">Elevated Watch</span></dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 01 — THE PROBLEM -->
+<section class="story-section reveal">
+  <div class="container-wide story-statement">
+    <p class="story-index">01 — THE PROBLEM</p>
+    <h2 class="display-heading">EXTREME RAINFALL<br>IS LOCAL.<br><span class="gradient-text">BUT WEATHER DATA<br>IS GLOBAL.</span></h2>
+    <p>Cloudburst events occur over relatively small areas and short time periods, often just a few kilometres and a few hours. Global weather models forecast atmospheric conditions at scale — the gap between global forecast and local risk is where CloudGuard operates.</p>
+  </div>
+</section>
+
+<!-- SECTION 02 — THE SIGNAL -->
+<section class="story-section reveal section-alt">
+  <div class="container-wide story-statement">
+    <p class="story-index">02 — THE SIGNAL</p>
+    <h2 class="display-heading">WEATHER MODELS<br>GENERATE <span class="gradient-text">ATMOSPHERIC<br>INFORMATION.</span></h2>
+    <p>ECMWF IFS HRES forecasts dozens of atmospheric variables for every location, hour by hour. CloudGuard reads that signal continuously and carries it forward into the risk engine.</p>
+  </div>
+  <div class="container-wide signal-flow">
+    <div class="signal-lanes" aria-hidden="true">
+      <div class="signal-lane"><span class="signal-lane-label">Precipitation</span><div class="signal-lane-track"><div class="signal-lane-fill"></div></div></div>
+      <div class="signal-lane"><span class="signal-lane-label">Cloud Cover</span><div class="signal-lane-track"><div class="signal-lane-fill"></div></div></div>
+      <div class="signal-lane"><span class="signal-lane-label">Humidity</span><div class="signal-lane-track"><div class="signal-lane-fill"></div></div></div>
+      <div class="signal-lane"><span class="signal-lane-label">Pressure</span><div class="signal-lane-track"><div class="signal-lane-fill"></div></div></div>
+      <div class="signal-lane"><span class="signal-lane-label">Wind</span><div class="signal-lane-track"><div class="signal-lane-fill"></div></div></div>
+      <div class="signal-lane"><span class="signal-lane-label">Temperature</span><div class="signal-lane-track"><div class="signal-lane-fill"></div></div></div>
+    </div>
+    <div class="signal-arrow" aria-hidden="true">→</div>
+    <div class="signal-engine">
+      <div class="se-label">Weather Feature Engine</div>
+      <div class="se-name">CloudGuard</div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 03 — THE INTELLIGENCE -->
+<section class="story-section reveal">
+  <div class="container-wide story-statement">
+    <p class="story-index">03 — THE INTELLIGENCE</p>
+    <h2 class="display-heading">WEATHER FEATURES,<br><span class="gradient-text">TRANSFORMED INTO<br>RISK SIGNALS.</span></h2>
+    <p>A sophisticated product pipeline turns raw forecast data into a single, interpretable risk score — nothing in between is hidden.</p>
+  </div>
+  <div class="container-wide pipeline">
+    <div class="pipeline-node"><div class="pn-index">01</div><div class="pn-title">Location</div><div class="pn-desc">Any coordinate pair within India</div></div>
+    <div class="pipeline-connector" aria-hidden="true"></div>
+    <div class="pipeline-node"><div class="pn-index">02</div><div class="pn-title">ECMWF IFS HRES</div><div class="pn-desc">72-hour high-resolution forecast window</div></div>
+    <div class="pipeline-connector" aria-hidden="true"></div>
+    <div class="pipeline-node"><div class="pn-index">03</div><div class="pn-title">Feature Engineering</div><div class="pn-desc">Precipitation, cloud, humidity, pressure, wind</div></div>
+    <div class="pipeline-connector" aria-hidden="true"></div>
+    <div class="pipeline-node"><div class="pn-index">04</div><div class="pn-title">XGBoost</div><div class="pn-desc">Gradient-boosted decision trees</div></div>
+    <div class="pipeline-connector" aria-hidden="true"></div>
+    <div class="pipeline-node"><div class="pn-index">05</div><div class="pn-title">Risk Score</div><div class="pn-desc">Relative risk, 0–100</div></div>
+  </div>
+  <div class="container-wide" style="margin-top:var(--space-2xl)">
+    <div class="grid-4" id="tech-stats">
+      <div class="card" style="text-align:center"><div class="tc-value" id="stat-events">—</div><div class="fs-label">Training Events</div></div>
+      <div class="card" style="text-align:center"><div class="tc-value" id="stat-features">—</div><div class="fs-label">Engineered Features</div></div>
+      <div class="card" style="text-align:center"><div class="tc-value" id="stat-prauc">—</div><div class="fs-label">Test PR-AUC</div></div>
+      <div class="card" style="text-align:center"><div class="tc-value" id="stat-roc">—</div><div class="fs-label">Test ROC-AUC</div></div>
+    </div>
+    <div style="text-align:center;margin-top:var(--space-lg)">
+      <a href="/technology.html" class="btn btn-secondary">Full Technology Details</a>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 04 — THE MAP -->
+<section class="story-section reveal section-alt">
+  <div class="container-wide story-statement">
+    <p class="story-index">04 — THE MAP</p>
+    <h2 class="display-heading">EXPLORE INDIA'S<br><span class="gradient-text">CLOUDBURST HISTORY.</span></h2>
+    <p id="events-subhead">Sourced from peer-reviewed catalogs (Pareta &amp; Pareta 2025, Khanduri 2020), government reports, and state disaster management authorities. Every event traceable to a source — never fabricated.</p>
+  </div>
+  <div class="container-wide">
+    <dl class="coverage-banner">
+      <div><dt>India weather coverage</dt><dd id="coverage-weather-2">All of India — ECMWF IFS HRES</dd></div>
+      <div><dt>ML validated coverage</dt><dd id="coverage-ml-2">Indian Himalayan Region only</dd></div>
+    </dl>
+    <div id="events-map" class="map-container" aria-label="Map of historical cloudburst events across India"></div>
+    <div style="text-align:center;margin-top:var(--space-lg)">
+      <a href="/events.html" class="btn btn-secondary">Explore All Events</a>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 05 — THE DECISION -->
+<section class="story-section reveal">
+  <div class="container-wide story-statement">
+    <p class="story-index">05 — THE DECISION</p>
+    <h2 class="display-heading">RISK INTELLIGENCE,<br><span class="gradient-text">TURNED INTO ACTION.</span></h2>
+    <p>Every forecast maps to one of three bands. CloudGuard reports a relative model risk score — not a calibrated probability of occurrence.</p>
+  </div>
+  <div class="container-wide">
+    <div class="risk-tiers">
+      <div class="risk-tier risk-tier-low"><h3>Low</h3><p>Conditions do not resemble the model's learned cloudburst signature. Routine monitoring is sufficient.</p></div>
+      <div class="risk-tier risk-tier-watch"><h3>Elevated Watch</h3><p>Weather features show a partial match to historical cloudburst conditions. Increased situational awareness is warranted.</p></div>
+      <div class="risk-tier risk-tier-warning"><h3>Cloudburst Warning</h3><p>Weather features strongly resemble historical cloudburst conditions. Treat as a screening signal, not a certainty.</p></div>
+    </div>
+    <p class="risk-note">CloudGuard is a decision-support screening tool. It does not replace official India Meteorological Department warnings, and a high false-alarm rate is expected by design.</p>
+    <div style="margin-top:var(--space-lg)"><a href="/forecast.html" class="btn btn-primary">Check a Location</a></div>
+  </div>
+</section>
+
+<!-- SECTION 06 — ENTERPRISE -->
+<section class="story-section reveal section-alt" id="use-cases">
+  <div class="container-wide story-statement">
+    <p class="story-index">06 — ENTERPRISE</p>
+    <h2 class="display-heading">BUILD CLIMATE<br><span class="gradient-text">RESILIENCE INTO<br>OPERATIONS.</span></h2>
+    <p>CloudGuard supports organizations where extreme rainfall shapes operational decisions.</p>
+  </div>
+  <div class="container-wide usecase-editorial">
+    <div class="usecase-card"><div class="uc-index">01</div><h3>Agriculture</h3><p>Protect crop operations through weather-aware planning.</p></div>
+    <div class="usecase-card"><div class="uc-index">02</div><h3>Infrastructure</h3><p>Support planning for roads, bridges and drainage systems.</p></div>
+    <div class="usecase-card"><div class="uc-index">03</div><h3>Insurance</h3><p>Provide location-specific climate risk intelligence.</p></div>
+    <div class="usecase-card"><div class="uc-index">04</div><h3>Disaster Management</h3><p>Support preparedness and resource planning.</p></div>
+    <div class="usecase-card"><div class="uc-index">05</div><h3>Weather &amp; Climate</h3><p>Integrate risk intelligence into climate applications.</p></div>
+    <div class="usecase-card"><div class="uc-index">06</div><h3>Research</h3><p>Explore historical cloudburst events and model behaviour.</p></div>
+  </div>
+</section>
+
+<!-- MODEL TRANSPARENCY -->
+<section class="story-section reveal">
+  <div class="container-wide story-statement">
+    <p class="story-index">TRANSPARENCY</p>
+    <h2 class="display-heading">HONEST ABOUT<br><span class="gradient-text">LIMITATIONS.</span></h2>
+  </div>
+  <div class="container-wide">
+    <div class="card card-lg" style="max-width:760px">
+      <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:12px">
+        <li style="display:flex;gap:12px;align-items:start"><span style="color:var(--accent);font-size:1.1rem" aria-hidden="true">●</span><span style="color:var(--text-secondary);font-size:0.9rem">Model output represents <strong style="color:var(--text-primary)">relative risk</strong>, not calibrated event probabilities</span></li>
+        <li style="display:flex;gap:12px;align-items:start"><span style="color:var(--accent);font-size:1.1rem" aria-hidden="true">●</span><span style="color:var(--text-secondary);font-size:0.9rem">Forecast uncertainty exists — weather predictions become less reliable further ahead</span></li>
+        <li style="display:flex;gap:12px;align-items:start"><span style="color:var(--accent);font-size:1.1rem" aria-hidden="true">●</span><span style="color:var(--text-secondary);font-size:0.9rem">Cloudbursts are highly localised — a risk score applies to the specific coordinates queried</span></li>
+        <li style="display:flex;gap:12px;align-items:start"><span style="color:var(--accent);font-size:1.1rem" aria-hidden="true">●</span><span style="color:var(--text-secondary);font-size:0.9rem">High false-alarm rate is expected — the model is a screening tool, not an autonomous trigger</span></li>
+        <li style="display:flex;gap:12px;align-items:start"><span style="color:var(--accent);font-size:1.1rem" aria-hidden="true">●</span><span style="color:var(--text-secondary);font-size:0.9rem">Official IMD warnings remain authoritative — <strong style="color:var(--text-primary)">always verify with India Meteorological Department</strong></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="story-section reveal">
+  <div class="container final-cta">
+    <h2 class="display-heading">BUILD FOR<br><span class="gradient-text">WEATHER RISK.</span></h2>
+    <p>Turn atmospheric data into actionable climate intelligence.</p>
+    <div class="hero-actions">
+      <a href="/forecast.html" class="btn btn-primary">Explore Forecast</a>
+      <a href="mailto:pranay.pabothu@gmail.com?subject=CloudGuard%20Demo%20Request" class="btn btn-secondary">Request a Demo</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <p class="footer-disclaimer">CloudGuard is a model-based decision-support platform and does not replace official meteorological warnings. Verify operational decisions with the India Meteorological Department and relevant authorities.</p>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">CloudGuard</div>
+        <p class="footer-desc">AI-powered cloudburst risk intelligence platform. Uses ECMWF IFS HRES weather forecasts and machine-learning risk analysis to provide location-level extreme-rainfall screening.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="/forecast.html">Forecast</a>
+        <a href="/events.html">Historical Events</a>
+        <a href="/technology.html">Technology</a>
+        <a href="/history.html">History</a>
+      </div>
+      <div class="footer-col">
+        <h4>Research</h4>
+        <a href="/technology.html#methodology">Methodology</a>
+        <a href="/technology.html#performance">Model Performance</a>
+        <a href="/technology.html#transparency">Transparency</a>
+      </div>
+      <div class="footer-col">
+        <h4>Data Sources</h4>
+        <a href="https://open-meteo.com/" target="_blank" rel="noopener">ECMWF IFS / Open-Meteo</a>
+        <a href="#">Pareta &amp; Pareta (2025)</a>
+        <a href="#">Khanduri (2020)</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>CloudGuard provides model-based risk intelligence. It is not a replacement for official meteorological warnings.</p>
+      <p>Always verify with IMD and local disaster-management authorities.</p>
+    </div>
+  </div>
+</footer>
+</div><!-- /.site-content -->
+
+<script src="/js/atmosphere.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/map.js"></script>
+<script src="/js/interactions.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+  // Load stats + prose from the API — figures can never drift from the
+  // model and catalog that actually ship.
+  try {
+    const info = await API.modelInfo();
+    document.getElementById('stat-events').textContent = info.training_events;
+    document.getElementById('stat-features').textContent = info.features_count;
+    document.getElementById('stat-prauc').textContent = info.test_metrics.pr_auc;
+    document.getElementById('stat-roc').textContent = info.test_metrics.roc_auc;
+
+    const cat = info.event_catalog;
+    document.getElementById('events-subhead').textContent =
+      `${cat.verified} verified events and ${cat.unconfirmed} unconfirmed extreme-rainfall reports (${cat.date_range}), sourced from peer-reviewed catalogs (Pareta & Pareta 2025, Khanduri 2020), government reports, and state disaster management authorities. Every event traceable to a source — never fabricated.`;
+
+    // Weather reach and ML validation are reported separately, from the API,
+    // and mirrored into both the hero strip and the section 04 banner.
+    const weatherLine = 'All of India — ' + info.weather_source;
+    const mlLine = `Indian Himalayan Region only (${info.dataset.himalayan_positives}/${info.dataset.positives} labelled events)`;
+    document.getElementById('coverage-weather').textContent = weatherLine;
+    document.getElementById('coverage-ml').textContent = mlLine;
+    document.getElementById('coverage-weather-2').textContent = weatherLine;
+    document.getElementById('coverage-ml-2').textContent = mlLine;
+  } catch(e) { console.error('Failed to load model info:', e); }
+
+  // Section 04 map: India's historical cloudburst catalog.
+  try {
+    Map.init('events-map', [22.5, 82], 5);
+    const events = await API.events();
+    Map.loadEvents(events);
+  } catch(e) { console.error('Events map error:', e); }
+});
+
+// Hero atmospheric orb — subtle pointer parallax, desktop only, disabled
+// under prefers-reduced-motion. Restrained: a few degrees of rotation.
+(function () {
+  var orb = document.getElementById('atmos-orb');
+  if (!orb) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (window.matchMedia('(pointer: coarse)').matches) return;
+  var core = orb.querySelector('.orb-core');
+  if (!core) return;
+  document.querySelector('.hero-visual').addEventListener('mousemove', function (e) {
+    var r = orb.getBoundingClientRect();
+    var px = (e.clientX - r.left) / r.width - 0.5;
+    var py = (e.clientY - r.top) / r.height - 0.5;
+    orb.style.setProperty('--ry', (px * 10).toFixed(2) + 'deg');
+    orb.style.setProperty('--rx', (py * -10).toFixed(2) + 'deg');
+  }, { passive: true });
+  document.querySelector('.hero-visual').addEventListener('mouseleave', function () {
+    orb.style.setProperty('--rx', '0deg');
+    orb.style.setProperty('--ry', '0deg');
+  });
+})();
+</script>
+</body>
+</html>

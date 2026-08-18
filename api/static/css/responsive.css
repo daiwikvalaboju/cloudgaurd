@@ -1,0 +1,93 @@
+/* CloudGuard — Responsive + Page-Specific Styles */
+
+/* === HERO SECTION === */
+.hero{padding:var(--space-2xl) 0;min-height:80vh;display:flex;align-items:center;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-2xl);align-items:center}
+.hero h1{margin-bottom:var(--space-md)}
+.hero .lead{font-size:1.125rem;color:var(--text-secondary);line-height:1.7;margin-bottom:var(--space-xl);max-width:520px}
+.hero-actions{display:flex;gap:var(--space-md);flex-wrap:wrap}
+.hero-credibility{margin-top:var(--space-xl);font-size:0.8rem;color:var(--text-muted)}
+.hero-visual{position:relative;display:flex;align-items:center;justify-content:center}
+.hero-visual .hero-map-preview{width:100%;height:400px;border-radius:var(--radius-lg);background:var(--bg-card);border:1px solid var(--border);overflow:hidden}
+@media(max-width:768px){.hero{min-height:auto;padding:var(--space-xl) 0}.hero-grid{grid-template-columns:1fr}.hero-visual{order:-1}}
+
+/* === SECTION LAYOUTS === */
+.section{padding:var(--space-2xl) 0}
+.section-header{text-align:center;margin-bottom:var(--space-xl)}
+.section-header h2{margin-bottom:var(--space-sm)}
+.section-header p{color:var(--text-secondary);max-width:600px;margin:0 auto}
+.section-header[style*="text-align:left"] p{margin:0}
+/* Translucent so the site-wide rain reads as one continuous layer instead of
+   being chopped into stripes by the alternating bands. --bg-secondary is #0f1629. */
+.section-alt{background:rgba(15,22,41,0.82)}
+
+/* === PRODUCT FLOW === */
+.flow-steps{display:flex;align-items:center;justify-content:center;gap:var(--space-md);flex-wrap:wrap;margin-top:var(--space-xl)}
+.flow-step{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);padding:var(--space-md) var(--space-lg);text-align:center;min-width:140px}
+.flow-step .fs-icon{font-size:1.5rem;margin-bottom:var(--space-sm)}
+.flow-step .fs-label{font-size:0.8rem;font-weight:500;color:var(--text-secondary)}
+.flow-arrow{color:var(--accent);font-size:1.5rem}
+@media(max-width:768px){.flow-steps{flex-direction:column}.flow-arrow{transform:rotate(90deg)}}
+
+/* === FEATURE CARDS (Why CloudGuard) === */
+.feature-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);padding:var(--space-lg);transition:transform 0.2s,border-color 0.2s}
+.feature-card:hover{transform:translateY(-2px);border-color:var(--border-light)}
+.feature-card .fc-icon{width:48px;height:48px;background:var(--accent-glow);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;font-size:1.25rem;margin-bottom:var(--space-md)}
+.feature-card h3{font-size:1rem;margin-bottom:var(--space-sm)}
+.feature-card p{font-size:0.85rem;color:var(--text-secondary);line-height:1.6}
+
+/* === USE CASE CARDS === */
+.usecase-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);padding:var(--space-lg);transition:border-color 0.2s}
+.usecase-card:hover{border-color:var(--accent-dim)}
+.usecase-card h3{font-size:1rem;margin-bottom:var(--space-sm)}
+.usecase-card p{font-size:0.85rem;color:var(--text-secondary);line-height:1.5}
+
+/* === FORECAST PAGE === */
+.forecast-layout{display:grid;grid-template-columns:1fr 280px;gap:var(--space-xl);align-items:start}
+.forecast-main{min-width:0}
+.forecast-sidebar{position:sticky;top:calc(var(--nav-height) + var(--space-lg))}
+.forecast-location{margin-bottom:var(--space-lg)}
+.forecast-location h1{font-size:1.75rem;margin-bottom:4px}
+.forecast-location .fl-coords{font-size:0.85rem;color:var(--text-secondary);font-family:var(--font-mono)}
+.forecast-location .fl-meta{font-size:0.8rem;color:var(--text-muted);margin-top:var(--space-sm)}
+.forecast-score{text-align:center;padding:var(--space-xl) 0}
+.forecast-score .fs-value{font-size:3.5rem;font-weight:800;line-height:1}
+.forecast-score .fs-pct{font-size:1.25rem;color:var(--text-secondary)}
+.forecast-score .fs-label{margin-top:var(--space-sm)}
+.forecast-day-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:var(--space-md);margin-top:var(--space-lg)}
+.day-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);padding:var(--space-md);text-align:center}
+.day-card .dc-date{font-size:0.75rem;color:var(--text-muted);font-weight:500}
+.day-card .dc-score{font-size:1.75rem;font-weight:700;margin:var(--space-sm) 0}
+.day-card .dc-level{font-size:0.75rem;font-weight:600;text-transform:uppercase}
+@media(max-width:1024px){.forecast-layout{grid-template-columns:1fr}.forecast-sidebar{position:static}}
+
+/* === SEARCH OVERLAY === */
+.search-overlay{position:relative;width:100%}
+.search-main{display:flex;gap:var(--space-sm);align-items:center}
+.search-main .form-input{flex:1}
+.search-geo-btn{padding:10px 14px;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-sm);color:var(--text-secondary);cursor:pointer;font-size:0.9rem;transition:all 0.2s;white-space:nowrap;font-family:var(--font-sans)}
+.search-geo-btn:hover{border-color:var(--accent);color:var(--accent)}
+.search-geo-btn.locating{color:var(--accent);animation:pulse 1s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.5}}
+
+/* === TECHNOLOGY PAGE === */
+.tech-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:var(--space-lg)}
+.tech-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);padding:var(--space-lg)}
+.tech-card h3{font-size:1rem;margin-bottom:var(--space-sm)}
+.tech-card .tc-value{font-size:1.5rem;font-weight:700;color:var(--accent);margin-bottom:var(--space-xs)}
+.tech-card p{font-size:0.85rem;color:var(--text-secondary);line-height:1.5}
+
+/* === EVENTS TABLE === */
+.events-table{width:100%;border-collapse:collapse;margin-top:var(--space-lg)}
+.events-table th{text-align:left;padding:var(--space-sm) var(--space-md);font-size:0.75rem;font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.05em;border-bottom:1px solid var(--border)}
+.events-table td{padding:var(--space-sm) var(--space-md);font-size:0.85rem;border-bottom:1px solid var(--border);color:var(--text-secondary)}
+.events-table tr:hover td{background:var(--bg-card)}
+
+/* === MAP CONTAINER === */
+.map-container{width:100%;height:500px;border-radius:var(--radius-md);overflow:hidden;border:1px solid var(--border);margin-top:var(--space-lg)}
+.map-container-sm{height:300px}
+
+/* === CTA SECTION === */
+.cta-section{text-align:center;padding:var(--space-2xl);background:linear-gradient(135deg,rgba(56, 213, 255,0.08),rgba(0,100,200,0.08));border-radius:var(--radius-lg);border:1px solid var(--border-light)}
+.cta-section h2{margin-bottom:var(--space-md)}
+.cta-section p{color:var(--text-secondary);margin-bottom:var(--space-xl);max-width:500px;margin-left:auto;margin-right:auto}

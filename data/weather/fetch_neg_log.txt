@@ -1,0 +1,34 @@
+progress: 25 fetched
+progress: 50 fetched
+progress: 75 fetched
+progress: 100 fetched
+progress: 125 fetched
+progress: 150 fetched
+progress: 175 fetched
+progress: 200 fetched
+progress: 225 fetched
+progress: 250 fetched
+progress: 275 fetched
+progress: 300 fetched
+progress: 325 fetched
+progress: 350 fetched
+progress: 375 fetched
+progress: 400 fetched
+progress: 425 fetched
+progress: 450 fetched
+progress: 475 fetched
+progress: 500 fetched
+progress: 525 fetched
+progress: 550 fetched
+progress: 575 fetched
+progress: 600 fetched
+progress: 625 fetched
+progress: 650 fetched
+progress: 675 fetched
+progress: 700 fetched
+progress: 725 fetched
+
+negative windows: 740 total, status summary:
+status
+ok       736
+error      4

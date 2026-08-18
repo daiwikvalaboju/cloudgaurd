@@ -1,0 +1,80 @@
+ok   CB0073 2017-05-26 Tatalgaon and Bijrani near Chaukhutia      elev=941.0 hours=120 nulls=0
+ok   CB0074 2017-06-16 Kedarnath & Rambara, Rudraprayag           elev=2712.0 hours=120 nulls=0
+ok   CB0075 2017-07-05 Haridwar                                   elev=295.0 hours=120 nulls=0
+ok   CB0076 2017-07-20 Thathri, Doda District                     elev=1812.0 hours=120 nulls=0
+ok   CB0077 2017-08-14 Pithoragarh                                elev=1602.0 hours=120 nulls=0
+ok   CB0078 2017-08-14 Solan                                      elev=1460.0 hours=120 nulls=0
+ok   CB0079 2018-05-02 Chamoli                                    elev=1898.0 hours=120 nulls=0
+ok   CB0080 2018-06-01 Tehri                                      elev=1697.0 hours=120 nulls=0
+ok   CB0081 2018-07-02 Pithoragarh                                elev=1602.0 hours=120 nulls=0
+ok   CB0082 2018-07-11 Dehradun                                   elev=678.0 hours=120 nulls=0
+ok   CB0083 2018-07-16 Chamoli                                    elev=1898.0 hours=120 nulls=0
+ok   CB0084 2018-07-17 Uttarkashi                                 elev=4586.0 hours=120 nulls=0
+ok   CB0085 2018-07-19 Malari village of Niti Ghati in Joshimat   elev=3498.0 hours=120 nulls=0
+ok   CB0086 2019-06-02 Chamoli, Almora                            elev=1496.0 hours=120 nulls=0
+ok   CB0087 2019-07-04 Rudra Prayag, Pauri, Uttarkashi            elev=677.0 hours=120 nulls=0
+ok   CB0088 2019-08-01 Poonch                                     elev=985.0 hours=120 nulls=0
+ok   CB0089 2019-08-07 Rudra Prayag, Chamoli                      elev=677.0 hours=120 nulls=0
+ok   CB0090 2019-08-08 Padmalla-Faldiya, Dewal block, Chamoli     elev=2262.0 hours=120 nulls=0
+ok   CB0091 2019-08-09 Tehri, Rudra Prayag                        elev=1697.0 hours=120 nulls=0
+ok   CB0092 2019-08-12 Bageshwar                                  elev=1797.0 hours=120 nulls=0
+ok   CB0093 2019-08-18 Tikochi, Makudi, Arakot, Uttarkashi        elev=1675.0 hours=120 nulls=0
+ok   CB0094 2019-08-23 Uttarkashi                                 elev=4586.0 hours=120 nulls=0
+ok   CB0095 2019-09-02 Almora                                     elev=1140.0 hours=120 nulls=0
+ok   CB0096 2019-09-06 Govindghat, Joshimath tehsil, Chamoli      elev=1778.0 hours=120 nulls=0
+ok   CB0097 2019-09-06 Pithoragarh                                elev=1602.0 hours=120 nulls=0
+ok   CB0098 2019-09-27 Dehradun                                   elev=678.0 hours=120 nulls=0
+ok   CB0099 2020-07-14 Pithoragarh                                elev=1602.0 hours=120 nulls=0
+ok   CB0100 2020-07-19 Chamoli                                    elev=1898.0 hours=120 nulls=0
+ok   CB0101 2020-07-19 Pithoragarh                                elev=1602.0 hours=120 nulls=0
+ok   CB0102 2020-07-28 Pithoragarh, Chamoli                       elev=1531.0 hours=120 nulls=0
+ok   CB0103 2020-08-09 Tehri                                      elev=1697.0 hours=120 nulls=0
+ok   CB0104 2020-08-10 Rudra Prayag, Bageshwar                    elev=877.0 hours=120 nulls=0
+ok   CB0105 2020-08-19 Dehradun                                   elev=678.0 hours=120 nulls=0
+ok   CB0106 2020-08-19 Gohar, Mandi                               elev=1352.0 hours=120 nulls=0
+ok   CB0107 2020-08-25 Chamoli                                    elev=1898.0 hours=120 nulls=0
+ok   CB0108 2021-05-03 Tehri, Uttarkashi, Rudra Prayag            elev=877.0 hours=120 nulls=0
+ok   CB0109 2021-05-04 Chamoli, Rudra Prayag                      elev=1898.0 hours=120 nulls=0
+ok   CB0110 2021-05-05 Almora                                     elev=1140.0 hours=120 nulls=0
+ok   CB0111 2021-05-06 Tehri                                      elev=1697.0 hours=120 nulls=0
+ok   CB0112 2021-05-07 Uttarkashi                                 elev=4586.0 hours=120 nulls=0
+ok   CB0113 2021-05-11 Tehri                                      elev=1697.0 hours=120 nulls=0
+ok   CB0114 2021-05-12 Tehri, Chamoli                             elev=814.0 hours=120 nulls=0
+ok   CB0115 2021-05-20 Dehradun, Chamoli                          elev=962.0 hours=120 nulls=0
+ok   CB0116 2021-05-30 Bangwadi Village, Pauri                    elev=1699.0 hours=120 nulls=0
+ok   CB0117 2021-07-12 Bhagsu Nag in Dharamshala                  elev=1757.0 hours=120 nulls=0
+ok   CB0118 2021-07-17 Bageshwar                                  elev=1797.0 hours=120 nulls=0
+ok   CB0119 2021-07-19 Uttarkashi                                 elev=4586.0 hours=120 nulls=0
+ok   CB0120 2021-07-27 Dehradun and surrounding areas             elev=656.0 hours=120 nulls=0
+ok   CB0121 2021-07-28 Hunzar, Dachhan Area, Kishtwar             elev=4248.0 hours=120 nulls=0
+ok   CB0122 2022-07-06 Challal, Kasol / Kullu                     elev=1587.0 hours=120 nulls=0
+ok   CB0123 2022-07-08 Pahalgam, Amarnath Shrine Route            elev=2182.0 hours=120 nulls=0
+ok   CB0124 2022-07-28 Chanaighad, Kullu                          elev=2348.0 hours=120 nulls=0
+ok   CB0125 2022-08-08 Kandhwara, Chamba                          elev=2278.0 hours=120 nulls=0
+ok   CB0126 2022-08-19 Chowari, Chamba                            elev=1016.0 hours=120 nulls=0
+ok   CB0127 2022-09-25 Dharedi, Chamba                            elev=1001.0 hours=120 nulls=0
+ok   CB0128 2022-09-25 Mangarh, Sirmaur                           elev=1636.0 hours=120 nulls=0
+ok   CB0129 2023-06-24 Painka, Chamoli district                   elev=2049.0 hours=120 nulls=0
+ok   CB0130 2023-07-06 Chal Village, Pithoragarh                  elev=2814.0 hours=120 nulls=0
+ok   CB0131 2023-07-10 Niti Valley, Joshimath-Malari              elev=3498.0 hours=120 nulls=0
+ok   CB0132 2023-07-15 Ungiya, Bageshwar                          elev=2092.0 hours=120 nulls=0
+ok   CB0133 2023-07-18 Kumtoli, Kapkot Tehsil                     elev=2178.0 hours=120 nulls=0
+ok   CB0134 2023-07-20 Raulim Thalisain                           elev=1699.0 hours=120 nulls=0
+ok   CB0135 2023-08-01 Amigarhi, Kotabagh                         elev=2087.0 hours=120 nulls=0
+ok   CB0136 2023-08-04 Gaurikund, Rudraprayag                     elev=2026.0 hours=120 nulls=0
+ok   CB0137 2023-08-06 Maroda, Dhanolti                           elev=1945.0 hours=120 nulls=0
+ok   CB0138 2023-08-13 Lincholi, Kedarnath                        elev=3162.0 hours=120 nulls=0
+ok   CB0139 2023-08-13 Pauri                                      elev=1677.0 hours=120 nulls=0
+ok   CB0140 2023-08-14 Jalla Gadera, Uttarkashi                   elev=2388.0 hours=120 nulls=0
+ok   CB0141 2023-08-22 Aamsaur Village, Pauri                     elev=570.0 hours=120 nulls=0
+ok   CB0142 2023-09-12 Aukhlyun, Mohan Dhai, Almora               elev=1604.0 hours=120 nulls=0
+ok   CB0143 2024-07-25 Palchan, Kullu                             elev=2321.0 hours=120 nulls=0
+ok   CB0144 2024-07-31 Gaurikund-Kedarnath                        elev=1555.0 hours=120 nulls=0
+ok   CB0145 2024-07-31 Kullu, Mandi, Shimla                       elev=1235.0 hours=120 nulls=0
+ok   CB0146 2024-08-04 Kawcherwan, Ganderbal                      elev=1807.0 hours=120 nulls=0
+
+--- manifest summary ---
+status
+ok    74
+
+wrote 74 rows -> /Users/daiwikvalaboju/Desktop/ehds/data/weather/ifs_manifest.csv

@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forecast — CloudGuard</title>
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/responsive.css">
+<link rel="stylesheet" href="/css/atmosphere.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body data-atmosphere="medium">
+<div class="site-content">
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a href="/" class="navbar-brand"><img src="/img/logo-mark.svg" alt="" class="navbar-logo" width="32" height="32">CloudGuard</a>
+  <button class="navbar-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.navbar-links').classList.toggle('open')">&#9776;</button>
+  <ul class="navbar-links">
+    <li><a href="/">Platform</a></li>
+    <li><a href="/forecast.html" class="active">Forecast</a></li>
+    <li><a href="/events.html">Historical Events</a></li>
+    <li><a href="/technology.html">Technology</a></li>
+    <li><a href="/forecast.html" class="navbar-cta">Check Risk</a></li>
+  </ul>
+</nav>
+
+<main class="container" style="padding-top:var(--space-xl);padding-bottom:var(--space-2xl)">
+  <div class="section-header reveal" style="text-align:left;margin-bottom:var(--space-xl)">
+    <p class="eyebrow">Risk Intelligence</p>
+    <h1 class="display-heading" style="font-size:clamp(2.2rem,4.4vw,3.6rem)">Cloudburst Risk Forecast</h1>
+  </div>
+
+  <!-- SEARCH SECTION -->
+  <section style="margin-bottom:var(--space-xl)">
+    <div class="search-overlay">
+      <div class="search-main">
+        <div class="form-group" style="flex:1;position:relative">
+          <label class="form-label" for="search-input">Search Location</label>
+          <input id="search-input" class="form-input" type="text" placeholder="Search city, district, or place in India..." autocomplete="off">
+          <div id="search-dropdown" class="search-dropdown" style="display:none"></div>
+        </div>
+        <div style="padding-top:22px">
+          <button id="geo-btn" class="search-geo-btn" title="Use my location">&#9737; Use My Location</button>
+        </div>
+      </div>
+      <div class="preset-chips" id="presets"></div>
+    </div>
+
+    <!-- COORDINATE INPUT (Advanced) -->
+    <details style="margin-top:var(--space-md)">
+      <summary style="font-size:0.8rem;color:var(--text-muted);cursor:pointer">Advanced / Coordinates</summary>
+      <div style="display:flex;gap:var(--space-sm);margin-top:var(--space-sm);align-items:end;flex-wrap:wrap">
+        <div class="form-group"><label class="form-label">Latitude</label><input id="lat" class="form-input" type="number" step="0.0001" min="6.5" max="37.5" value="22.5" style="width:140px"></div>
+        <div class="form-group"><label class="form-label">Longitude</label><input id="lon" class="form-input" type="number" step="0.0001" min="68" max="98" value="82.0" style="width:140px"></div>
+        <div class="form-group"><label class="form-label">Days</label>
+          <select id="days" class="form-select" style="width:100px"><option value="1">1</option><option value="3" selected>3</option><option value="5">5</option><option value="7">7</option></select>
+        </div>
+        <button id="go" class="btn btn-primary">Get Forecast</button>
+      </div>
+    </details>
+  </section>
+
+  <!-- BANNER -->
+  <div id="banner"></div>
+
+  <!-- LOADING -->
+  <div id="loading" style="display:none">
+    <div style="text-align:center;padding:var(--space-xl)">
+      <p style="color:var(--text-secondary)">Loading live ECMWF IFS forecast...</p>
+      <div style="display:flex;gap:var(--space-md);justify-content:center;margin-top:var(--space-lg)">
+        <div class="skeleton skeleton-card" style="width:200px"></div>
+        <div class="skeleton skeleton-card" style="width:200px"></div>
+        <div class="skeleton skeleton-card" style="width:200px"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FORECAST RESULTS -->
+  <div id="results" style="display:none">
+    <div class="forecast-layout">
+      <!-- MAIN CONTENT -->
+      <div class="forecast-main">
+        <!-- Location Header -->
+        <div class="forecast-location" id="loc-header"></div>
+
+        <!-- Today's Score -->
+        <div class="card card-lg forecast-score" id="main-score"></div>
+
+        <!-- Weather Conditions -->
+        <div style="margin-top:var(--space-xl)">
+          <h3 style="margin-bottom:var(--space-md)">Weather Conditions</h3>
+          <div class="weather-grid" id="weather-grid"></div>
+        </div>
+
+        <!-- Why This Risk -->
+        <div style="margin-top:var(--space-xl)">
+          <h3 style="margin-bottom:var(--space-md)">Why This Risk?</h3>
+          <div id="why-risk" class="card"></div>
+        </div>
+
+        <!-- Day Timeline -->
+        <div style="margin-top:var(--space-xl)">
+          <h3 style="margin-bottom:var(--space-md)">Forecast Timeline</h3>
+          <div class="forecast-day-cards" id="day-cards"></div>
+        </div>
+
+        <!-- Map -->
+        <div style="margin-top:var(--space-xl)">
+          <h3 style="margin-bottom:var(--space-md)">Location &amp; Historical Events</h3>
+          <div id="forecast-map" class="map-container"></div>
+        </div>
+
+        <!-- Model Info -->
+        <div style="margin-top:var(--space-xl)">
+          <div class="card" style="font-size:0.8rem;color:var(--text-muted)">
+            <strong style="color:var(--text-secondary)">Model &amp; Data Transparency</strong><br>
+            <span id="model-meta"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RISK SCALE (RIGHT SIDE) -->
+      <div class="forecast-sidebar">
+        <div class="card" style="text-align:center">
+          <h3 style="margin-bottom:var(--space-md);font-size:0.85rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em">Cloudburst Risk Scale</h3>
+          <div style="display:flex;justify-content:center;gap:var(--space-md);align-items:stretch">
+            <div>
+              <div class="risk-scale-labels">
+                <div class="risk-scale-label" style="color:var(--risk-very-high)">Very High</div>
+                <div class="risk-scale-label" style="color:var(--risk-high)">High</div>
+                <div class="risk-scale-label" style="color:var(--risk-elevated)">Elevated</div>
+                <div class="risk-scale-label" style="color:var(--risk-low)">Low</div>
+              </div>
+            </div>
+            <div style="position:relative">
+              <div class="risk-scale-bar">
+                <div class="risk-scale-marker" id="risk-marker" style="top:90%"></div>
+              </div>
+            </div>
+          </div>
+          <div id="risk-scale-note" style="margin-top:var(--space-md);font-size:0.7rem;color:var(--text-muted);line-height:1.5"></div>
+        </div>
+
+        <!-- Caveats -->
+        <div class="card card-sm" style="margin-top:var(--space-md);font-size:0.75rem;color:var(--text-muted)">
+          <strong style="color:var(--text-secondary)">Important</strong>
+          <p style="margin-top:4px">CloudGuard provides model-based risk intelligence. It is not a replacement for official IMD warnings.</p>
+          <p style="margin-top:4px">Always verify with India Meteorological Department and local disaster-management advisories.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <p class="footer-disclaimer">CloudGuard is a model-based decision-support platform and does not replace official meteorological warnings. Verify operational decisions with the India Meteorological Department and relevant authorities.</p>
+    <div class="footer-bottom" style="border-top:none;margin-top:0">
+      <p>&copy; CloudGuard — Model-based risk intelligence. Not a replacement for official warnings.</p>
+      <p><a href="/technology.html">Technology</a> · <a href="/events.html">Historical Events</a></p>
+    </div>
+  </div>
+</footer>
+</div><!-- /.site-content -->
+
+<script src="/js/atmosphere.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/location.js"></script>
+<script src="/js/map.js"></script>
+<script src="/js/interactions.js"></script>
+<script>
+const PRESETS = [
+  { name: 'Chennai', lat: 13.0827, lon: 80.2707, state: 'Tamil Nadu' },
+  { name: 'Warangal', lat: 17.9784, lon: 79.5941, state: 'Telangana' },
+  { name: 'Delhi', lat: 28.7041, lon: 77.1025, state: 'Delhi' },
+  { name: 'Mumbai', lat: 19.0760, lon: 72.8777, state: 'Maharashtra' },
+  { name: 'Bengaluru', lat: 12.9716, lon: 77.5946, state: 'Karnataka' },
+  { name: 'Kolkata', lat: 22.5726, lon: 88.3639, state: 'West Bengal' },
+  { name: 'Guwahati', lat: 26.1445, lon: 91.7362, state: 'Assam' },
+  { name: 'Srinagar', lat: 34.0837, lon: 74.7973, state: 'Jammu & Kashmir' },
+  { name: 'Kedarnath', lat: 30.7346, lon: 79.0669, state: 'Uttarakhand' },
+];
+
+let _lastLoc = null;
+
+const els = id => document.getElementById(id);
+
+// Presets
+const presetsEl = els('presets');
+PRESETS.forEach(p => {
+  const chip = document.createElement('button');
+  chip.className = 'preset-chip';
+  chip.textContent = p.name;
+  chip.onclick = () => { els('lat').value = p.lat; els('lon').value = p.lon; runForecast(); };
+  presetsEl.appendChild(chip);
+});
+
+// Search
+Location.initSearch(els('search-input'), els('search-dropdown'), async (result) => {
+  els('lat').value = result.lat;
+  els('lon').value = result.lon;
+  _lastLoc = result;
+  runForecast();
+});
+
+// Geolocation
+els('geo-btn').onclick = async () => {
+  const btn = els('geo-btn');
+  btn.classList.add('locating');
+  btn.textContent = 'Locating...';
+  try {
+    const pos = await Location.getCurrentPosition();
+    if (!Location.isIndia(pos.lat, pos.lon)) {
+      showBanner('error', 'Location is outside India. CloudGuard currently supports locations within India.');
+      return;
+    }
+    els('lat').value = pos.lat.toFixed(4);
+    els('lon').value = pos.lon.toFixed(4);
+    const loc = await Location.reverseGeocode(pos.lat, pos.lon);
+    _lastLoc = loc;
+    els('search-input').value = [loc.place, loc.state].filter(Boolean).join(', ');
+    runForecast();
+  } catch (e) {
+    showBanner('error', e.message);
+  } finally {
+    btn.classList.remove('locating');
+    btn.innerHTML = '&#9737; Use My Location';
+  }
+};
+
+// Go button
+els('go').onclick = runForecast;
+
+function showBanner(type, msg) {
+  els('banner').innerHTML = `<div class="banner banner-${type}">${msg}</div>`;
+}
+
+async function runForecast() {
+  const lat = parseFloat(els('lat').value);
+  const lon = parseFloat(els('lon').value);
+  const days = parseInt(els('days').value);
+
+  if (isNaN(lat) || isNaN(lon)) { showBanner('error', 'Invalid coordinates.'); return; }
+  if (!Location.isIndia(lat, lon)) {
+    showBanner('error', 'CloudGuard currently supports locations within India. Coordinates are outside the India bounding box.');
+    return;
+  }
+
+  els('banner').innerHTML = '';
+  els('loading').style.display = 'block';
+  els('results').style.display = 'none';
+  els('go').disabled = true;
+
+  try {
+    const data = await API.forecast(lat, lon, days);
+    renderForecast(data);
+  } catch (e) {
+    showBanner('error', e.message);
+  } finally {
+    els('loading').style.display = 'none';
+    els('go').disabled = false;
+  }
+}
+
+function renderForecast(data) {
+  els('results').style.display = 'block';
+
+  // Location header
+  const loc = data.location || _lastLoc || {};
+  const place = loc.place || 'Unknown Location';
+  const stateLine = [loc.district, loc.state, loc.country].filter(Boolean).join(', ');
+  els('loc-header').innerHTML = `
+    <h1>${place}</h1>
+    <div class="fl-coords">${data.lat.toFixed(4)}° N, ${data.lon.toFixed(4)}° E</div>
+    <div class="fl-meta">${stateLine}${data.elevation ? ' · Elevation: ' + data.elevation.toFixed(0) + ' m' : ''}</div>
+    <div class="fl-meta">Last updated: ${new Date(data.generated_at).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })}</div>
+  `;
+
+  // Save to history
+  const firstDay = data.target_days[0];
+  if (firstDay && firstDay.probability != null) {
+    History.addRecent({
+      ...loc, lat: data.lat, lon: data.lon,
+      riskScore: firstDay.probability,
+      riskLevel: firstDay.band ? firstDay.band.level : null,
+    });
+    History.addPrediction({
+      place, state: loc.state || '',
+      lat: data.lat, lon: data.lon,
+      targetDate: firstDay.date,
+      riskScore: firstDay.probability,
+      riskLevel: firstDay.band ? firstDay.band.level : null,
+      modelVersion: data.model_version,
+    });
+  }
+
+  // Weather unavailable
+  if (!data.weather_available) {
+    els('main-score').innerHTML = `<p style="color:var(--text-secondary)">Weather data temporarily unavailable</p>`;
+    return;
+  }
+
+  if (!data.target_days.length) {
+    els('main-score').innerHTML = `<p style="color:var(--text-secondary)">No complete forecast windows available</p>`;
+    return;
+  }
+
+  // Today's score (first day)
+  const today = data.target_days[0];
+  if (today.probability != null) {
+    const pct = (today.probability * 100).toFixed(1);
+    const level = today.band ? today.band.level : 'LOW';
+    const badgeClass = level.includes('WARNING') ? 'badge-high' : level.includes('ELEVATED') ? 'badge-elevated' : 'badge-low';
+    els('main-score').innerHTML = `
+      <div style="color:var(--text-muted);font-size:0.85rem;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:var(--space-sm)">
+        ${new Date(today.date + 'T12:00:00').toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
+      </div>
+      <div style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:var(--space-sm)">CloudGuard Risk Score</div>
+      <!-- Rendered as an index on 0-100, never as a percentage: the model output
+           is a relative risk score and is not a calibrated probability. -->
+      <div class="fs-value">${pct}<span class="fs-pct" style="font-size:0.42em;letter-spacing:0.04em"> / 100</span></div>
+      <div class="fs-label"><span class="badge ${badgeClass}">${level}</span></div>
+      <p style="margin-top:6px;font-size:0.72rem;color:var(--text-muted)">Relative model risk score — not a probability of occurrence.</p>
+      ${today.band ? `<p style="margin-top:var(--space-md);font-size:0.8rem;color:var(--text-secondary);max-width:360px;margin-left:auto;margin-right:auto">${today.band.advice}</p>` : ''}
+    `;
+
+    // Risk scale marker
+    const pctNum = today.probability * 100;
+    const markerPos = Math.max(2, Math.min(98, 100 - (pctNum / 0.15) * 100));
+    els('risk-marker').style.top = markerPos + '%';
+
+    // Risk scale note — served from the API so it tracks the real thresholds.
+    API.riskScale()
+      .then(rs => { els('risk-scale-note').textContent = rs.note; })
+      .catch(() => {
+        els('risk-scale-note').textContent =
+          'Bands derived from validation-set threshold tuning. Scores are relative risk, not calibrated probabilities.';
+      });
+
+    // Feature count comes from the deployed model, never hardcoded.
+    API.modelInfo()
+      .then(info => {
+        const el = document.getElementById('why-feature-count');
+        if (el) el.textContent = info.features_count + ' engineered';
+      })
+      .catch(() => {});
+  }
+
+  // Why This Risk
+  els('why-risk').innerHTML = `
+    <p style="font-size:0.85rem;color:var(--text-secondary);line-height:1.6">
+      <strong style="color:var(--text-primary)">Important model contributors</strong> for this forecast are based on the model's <span id="why-feature-count">engineered</span> weather features, including precipitation accumulation, cloud cover, humidity, pressure trends, and wind patterns over the preceding 72 hours.
+    </p>
+    <p style="font-size:0.8rem;color:var(--text-muted);margin-top:var(--space-sm)">Explanations are derived from model feature patterns, not causal attribution. Do not interpret as guaranteed predictions.</p>
+  `;
+
+  // Weather grid (from the first day's data — actual forecast data)
+  els('weather-grid').innerHTML = `
+    <div class="weather-card"><div class="wx-label">Source</div><div class="wx-value" style="font-size:1rem">ECMWF IFS</div><div class="wx-unit">HRES Model</div></div>
+    <div class="weather-card"><div class="wx-label">Elevation</div><div class="wx-value">${data.elevation ? data.elevation.toFixed(0) : '—'}</div><div class="wx-unit">meters</div></div>
+    <div class="weather-card"><div class="wx-label">Model</div><div class="wx-value" style="font-size:1rem">XGBoost</div><div class="wx-unit">${data.model_version}</div></div>
+    <div class="weather-card"><div class="wx-label">Features</div><div class="wx-value">45</div><div class="wx-unit">weather variables</div></div>
+  `;
+
+  // Day cards
+  els('day-cards').innerHTML = data.target_days.map(d => {
+    if (d.probability == null) return `<div class="day-card"><div class="dc-date">${d.date}</div><div style="color:var(--text-muted)">N/A</div></div>`;
+    const pct = (d.probability * 100).toFixed(1);
+    const level = d.band ? d.band.level : 'LOW';
+    const color = level.includes('WARNING') ? 'var(--risk-high)' : level.includes('ELEVATED') ? 'var(--risk-elevated)' : 'var(--risk-low)';
+    return `<div class="day-card">
+      <div class="dc-date">${new Date(d.date + 'T12:00:00').toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' })}</div>
+      <div class="dc-score" style="color:${color}">${pct}<span style="font-size:0.5em;opacity:0.7"> / 100</span></div>
+      <div class="dc-level" style="color:${color}">${level}</div>
+    </div>`;
+  }).join('');
+
+  // Model meta
+  els('model-meta').innerHTML = `Source: ${data.source} · Model: ${data.model} v${data.model_version} · Generated: ${new Date(data.generated_at).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })}`;
+
+  // Map
+  try {
+    Map.init('forecast-map', [data.lat, data.lon], 8);
+    Map.addMarker(data.lat, data.lon, place, '#38d5ff');
+    API.events().then(events => Map.loadEvents(events));
+  } catch(e) { console.error('Map error:', e); }
+
+  // Caveats from API
+  if (data.caveats && data.caveats.length) {
+    const existing = els('banner');
+    // Don't overwrite error banners
+  }
+}
+
+// Auto-run if lat/lon in URL
+const params = new URLSearchParams(window.location.search);
+if (params.has('lat') && params.has('lon')) {
+  els('lat').value = params.get('lat');
+  els('lon').value = params.get('lon');
+  if (params.has('days')) els('days').value = params.get('days');
+  runForecast();
+}
+</script>
+</body>
+</html>
